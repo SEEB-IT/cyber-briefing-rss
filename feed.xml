@@ -5,7 +5,53 @@
     <link>https://groupeseeb.sharepoint.com/it/SitePages/CollabHome.aspx</link>
     <description>Briefing hebdomadaire de l'actualité cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes attaques internationales.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 16 Nov 2026 10:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Briefing cybersécurité — semaine du 16 au 23 novembre 2026 : Java4Shell et NGINX, deux alertes critiques à corriger sans tarder</title>
+      <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
+      <guid isPermaLink="false">cyber-briefing-2026-11-23</guid>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 +0100</pubDate>
+      <description><![CDATA[
+<h2>🛡️ Thème de la semaine : deux alertes CERT-FR critiques — Java4Shell et F5 NGINX</h2>
+<p>Le 18 novembre, le CERT-FR a publié <b>deux alertes majeures</b> : la vulnérabilité <b>« java4shell » (CVE-2026-114938)</b> dans le décodeur Base64 d'OpenJDK/Oracle Java SE, corrigée le 17 novembre, qui peut permettre une exécution de code à distance sous certaines conditions, et <b>deux failles critiques de F5 NGINX (CVE-2026-123633 et CVE-2026-123007)</b>, exploitables sans authentification via HTTP/2, avec une preuve de concept publique. Le message de la semaine : <b>inventorier les systèmes exposés et appliquer les correctifs en priorité absolue</b>, en désactivant provisoirement HTTP/2 sur les NGINX non corrigés.</p>
+<h2>🇫🇷 ANSSI / CERT-FR</h2>
+<ul>
+<li><b>Alerte CERTFR-2026-ALE-016 (18 nov.)</b> : vulnérabilité « java4shell » dans Oracle Java SE — exécution arbitraire à distance sous certaines conditions (processeurs x86-64 supportant AVX-512 VBMI) ; OpenJDK est embarqué dans de nombreux logiciels (Keycloak, Jira, Confluence, Jenkins, Kafka, Solr, Elasticsearch) : vérifier versions et exposition (<a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/">alerte CERT-FR</a>, <a href="https://armees.com/java4shell-cve-2026-114938-alerte-anssi-infrastructures-critiques-18-novembre-2026/">Armees.com</a>).</li>
+<li><b>Alerte CERTFR-2026-ALE-017 (18 nov.)</b> : multiples vulnérabilités dans F5 NGINX — exécution de code à distance pré-authentification via HTTP/2 ; correctifs NGINX Open Source 1.30.7 et 1.31.9 ; désactiver HTTP/2 en attendant le correctif ; PoC publique pour CVE-2026-123007 (<a href="https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/">alerte CERT-FR</a>, <a href="https://armees.com/f5-nginx-anssi-failles-http2-cve-2026-123007-123633/">Armees.com</a>).</li>
+<li><b>Avis CERT-FR du 19 novembre</b> : plusieurs vulnérabilités affectant des produits Cisco (dont exécution de code à distance), correctifs partiellement disponibles (<a href="https://armees.com/cert-fr-cisco-vulnerabilites-openjdk-clamav-novembre-2026/">Armees.com</a>).</li>
+<li><b>ANSSI / IA</b> : le directeur général Vincent Strubel a qualifié l'intelligence artificielle de « multiplicateur de force » pour les cyberattaques, lors de la présentation du plan gouvernemental du 19 novembre (<a href="https://fr.qz.com/anssi-intelligence-artificielle-cyberattaques-multiplicateur-force-112126">QZ</a>).</li>
+</ul>
+<h2>🛰️ Cybermalveillance.gouv.fr</h2>
+<ul>
+<li><b>Audition au Sénat (19 nov.)</b> : l'ANSSI et Cybermalveillance.gouv.fr ont reconnu les limites de l'aide aux collectivités — 97 % des communes n'ont pas de DSI ; 28 % des collectivités interrogées ne se jugent pas concernées par les cyberattaques ; le GIP ACYMA alerte sur ses ressources et prépare l'évolution du label ExpertCyber (environ 200 prestataires) (<a href="https://alliancy.fr/au-senat-lanssi-reconnait-les-limites-de-son-aide-aux-collectivites-ba7977c7-2378-43eb-a358-652a07123f56">Alliancy</a>, <a href="https://armees.com/cybersecurite-communes-anssi-limites-aides-senat-novembre-2026/">Armees.com</a>).</li>
+<li><b>AlerteCyber PHP</b> : l'alerte sur les failles critiques de PHP (mise à jour du 16 nov.) reste d'actualité — mise à jour sans tarder des installations exposées (<a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alerte-cyber-failles-de-securite-critiques-dans-php-202610">cybermalveillance.gouv.fr</a>).</li>
+<li><b>17Cyber</b> : le service d'assistance aux victimes, piloté par Cybermalveillance.gouv.fr, sera développé dans le cadre du plan gouvernemental (<a href="https://www.info.gouv.fr/actualite/cybersecurite-de-nouvelles-mesures-pour-proteger-le-quotidien-des-francais">info.gouv.fr</a>).</li>
+</ul>
+<h2>🏦 France : actualités</h2>
+<ul>
+<li><b>Plan gouvernemental de cybersécurité (19 nov.)</b> : Sébastien Lecornu a présenté un plan de renforcement — niveau de menace « grave et inédit », budgets ministériels « fléchés uniquement à la cybersécurité », opération Gigawatt pour le secteur énergétique, 70 % des objectifs de sécurisation de l'État attendus fin 2026 (<a href="https://www.info.gouv.fr/actualite/cybersecurite-de-nouvelles-mesures-pour-proteger-le-quotidien-des-francais">info.gouv.fr</a>, <a href="https://www.clubic.com/actualite-640228-apres-le-piratage-du-fisc-et-des-frigos-sebastien-lecornu-devoile-son-plan-de-cybersecurite-pour-la-france.html">Clubic</a>).</li>
+<li><b>Projet de loi adopté par l'Assemblée (17 nov.)</b> : transposition de NIS 2 et renforcement des obligations de près de 20 000 organisations, pouvoirs de contrôle de l'ANSSI renforcés, objectif de conformité d'ici fin 2028 (<a href="https://www.info.gouv.fr/actualite/cybersecurite-de-nouvelles-mesures-pour-proteger-le-quotidien-des-francais">info.gouv.fr</a> — l'ANSSI donnera la priorité aux équipements connectés critiques).</li>
+<li><b>Petites centrales hydroélectriques visées</b> : l'ANSSI a indiqué que des équipements Schneider Electric de petites installations hydroélectriques françaises figuraient parmi les cibles de la campagne attribuée à des unités iraniennes (rapport CERTFR-2026-CTI-009) ; la France poursuit la coordination du C4 (<a href="https://lenergeek.com/2026/11/20/cyberattaque-petites-centrales-hydroelectriques-anssi-iran-novembre-2026-1633/">L'Énergéek</a>).</li>
+</ul>
+<h2>🌍 Monde : actualités internationales</h2>
+<ul>
+<li><b>Chaîne d'approvisionnement Optimizely</b> : un acteur non autorisé a injecté du JavaScript malveillant (skimmers de cartes bancaires) dans des projets clients d'Optimizely Experimentation ; environ <b>178 sites</b> de grandes organisations touchés, dont CNN, BBC et Zoom, dans une attaque plus large visant plusieurs fournisseurs de scripts tiers (<a href="https://www.newsweek.com/cyber-attack-websites-affected-12725863">Newsweek</a>).</li>
+<li><b>Attaques assistées par IA</b> : la Commission européenne a révélé avoir été ciblée fin octobre par une cybercampagne générée par l'IA (usage abusif d'un outil d'IA), détectée le 22 octobre, sans violation de données attestée à ce stade (<a href="https://www.cyberattaque.org/">Cyberattaque.org</a>, <a href="https://apnews.com/article/tech-outage-ai-security-patch-0c0f0cf4983a0f81ba88c4c4d2b8383f">AP News</a>).</li>
+<li><b>CISA — catalogue KEV</b> : quatre vulnérabilités ajoutées (Synology DSM, BerriAI LiteLLM, Apache Axis CVE-2026-90436, REDCap), exploitées activement pour rançongiciels, cryptominage et « LLMjacking » ; correctifs attendus des agences fédérales pour DSM/REDCap/Axis au 21 novembre et LiteLLM au 2 décembre (<a href="https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html">The Hacker News</a>).</li>
+<li><b>États-Unis</b> : intrusions apparentes signalées au ministère de l'Agriculture (système de paiements aux agriculteurs) et au FBI (base nationale NCIC, deuxième incident depuis septembre), dans un contexte de pannes techniques à répétition non attribuées à la cybercriminalité ; le directeur national cyber Sean Cairncross a été limogé (<a href="https://apnews.com/article/tech-outage-ai-security-patch-0c0f0cf4983a0f81ba88c4c4d2b8383f">AP News</a>).</li>
+<li><b>Europe / Japon</b> : la vague d'attaques contre les équipements frigorifiques industriels s'étend sur le continent ; au Japon, des entreprises visées par des piratages liés à l'outil d'IA Artex (<a href="https://www.cyberattaque.org/">Cyberattaque.org</a>).</li>
+</ul>
+<h2>🔑 À retenir</h2>
+<ol>
+<li><b>Patcher Java et NGINX en priorité absolue</b> : alertes CERTFR-2026-ALE-016 (java4shell) et ALE-017 (NGINX/HTTP/2, PoC publique) — inventorier les versions exposées, appliquer les correctifs, désactiver provisoirement HTTP/2 si nécessaire.</li>
+<li><b>Le cadre durcit</b> : plan gouvernemental du 19 novembre et projet de loi adopté — près de 20 000 organisations soumises à de nouvelles obligations, budgets cyber fléchés, pouvoirs de contrôle de l'ANSSI renforcés.</li>
+<li><b>Chaîne d'approvisionnement</b> : l'attaque via Optimizely (178 sites touchés) rappelle de maîtriser les scripts tiers intégrés aux sites web ; le dispositif Cybermalveillance.gouv.fr / 17Cyber reste le point d'entrée pour l'assistance.</li>
+<li><b>L'IA amplifie la menace</b> : « multiplicateur de force » selon l'ANSSI, campagne IA contre la Commission européenne — durcir l'authentification, la détection et la formation face aux attaques de plus en plus automatisées.</li>
+</ol>
+<p>Sources institutionnelles : <a href="https://cyber.gouv.fr">ANSSI</a> · <a href="https://cert.ssi.gouv.fr">CERT-FR</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a></p>
+<p><i>Sources presse (16–23 nov. 2026) : AFP, AP, presse spécialisée FR/EN.</i></p>
+]]>    </description>
+    </item>
     <item>
       <title>Briefing cybersécurité — semaine du 9 au 16 novembre 2026 : la vague de correctifs urgents</title>
       <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
