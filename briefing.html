@@ -211,35 +211,35 @@
   </div>
   <div class="horodatage">
     <div class="badge-direct"><span class="point"></span>Briefing hebdomadaire</div>
-    <div class="semaine" id="semaine">Semaine du 9 au 16 novembre 2026</div>
+    <div class="semaine" id="semaine">Semaine du 16 au 23 novembre 2026</div>
   </div>
 </header>
 
 <main>
   <!-- Slide 1 : thème de la semaine -->
   <section class="slide actif" data-slide>
-    <h1>🛡️ Une vague de <span class="rouge">correctifs urgents</span> à appliquer sans tarder</h1>
-    <div class="sous-titre">Chrome, PHP « PHP2Shell », Apache, Patch Tuesday : des vulnérabilités activement exploitées dans la nature</div>
+    <h1>🛡️ Java4Shell &amp; NGINX : <span class="rouge">deux alertes critiques</span> à corriger sans tarder</h1>
+    <div class="sous-titre">Le CERT-FR publie le 18 novembre deux alertes majeures : exécution de code à distance dans Java SE (CVE-2026-114938) et dans NGINX via HTTP/2 (CVE-2026-123633 / CVE-2026-123007)</div>
     <div class="cartes">
-      <img class="theme-image" id="theme-image" src="image-hebdo.jpg" alt="Illustration du thème de la semaine"
+      <img class="theme-image" id="theme-image" src="seeb-image.jpg" alt="Illustration du thème de la semaine"
            onerror="this.style.display='none'; this.closest('.cartes').style.flex='1 1 auto';" />
       <div class="carte">
-        <h2>Chrome</h2>
-        <p>Le CERT-FR a publié le <b>10 novembre</b> un avis sur des vulnérabilités de Google Chrome <b>activement exploitées</b>, dont <b>CVE-2026-125350</b> (use-after-free dans le composant XML, CVSS <b>8,8/10</b>).</p>
-        <p>Mise à jour urgente vers <b>Chrome 157.0.8103.50/51</b> sur les postes de travail.</p>
-        <div class="chiffre-cle">Gravité CVSS de la faille Chrome<span class="valeur">8,8</span></div>
+        <h2>Java4Shell</h2>
+        <p>Le décodeur <b>Base64 d'OpenJDK / Oracle Java SE</b> est vulnérable (CVE-2026-114938) : exécution de code à distance possible sous certaines conditions, corrigée par Oracle et OpenJDK le <b>17 novembre</b>.</p>
+        <p>Java est embarqué dans de nombreux logiciels (Keycloak, Jira, Confluence, Jenkins, Kafka, Solr, Elasticsearch) : <b>vérifier versions et exposition</b> des applications.</p>
+        <div class="chiffre-cle">Date du correctif Oracle / OpenJDK<span class="valeur">17 nov.</span></div>
       </div>
       <div class="carte">
-        <h2>PHP « PHP2Shell »</h2>
-        <p>Deux failles critiques PHP (CVE-2026-109618/109619) permettent une <b>exécution de code à distance sans authentification</b> ; exploitation confirmée par la CISA.</p>
-        <p>Enchaînées avec une faille du noyau Linux, elles ont permis de compromettre <b>25 pare-feu</b> Palo Alto aux États-Unis, au Japon, à Taïwan et en Corée du Sud.</p>
-        <div class="chiffre-cle">Pare-feu compromis via PHP2Shell<span class="valeur">25</span></div>
+        <h2>F5 NGINX</h2>
+        <p>Deux failles critiques permettent une <b>exécution de code à distance sans authentification</b> lorsque HTTP/2 est activé ; une <b>preuve de concept publique</b> existe pour CVE-2026-123007.</p>
+        <p>Correctifs NGINX Open Source <b>1.30.7 et 1.31.9</b> ; en attendant, <b>désactiver HTTP/2</b> sur les instances exposées (alerte CERTFR-2026-ALE-017).</p>
+        <div class="chiffre-cle">Failles critiques NGINX signalées<span class="valeur">2</span></div>
       </div>
       <div class="carte">
-        <h2>Patch Tuesday</h2>
-        <p>Microsoft a déployé un correctif mensuel d'ampleur inédite : près de <b>1 100 failles</b> corrigées dans Windows et Office, dont <b>au moins une déjà exploitée</b>.</p>
-        <p>Apache a également publié <b>2.4.71</b> le 11 novembre, corrigeant la faille critique CVE-2026-119618 (mod_http2).</p>
-        <div class="chiffre-cle">Failles corrigées par Microsoft<span class="valeur">≈ 1 100</span></div>
+        <h2>Priorité aux expositions</h2>
+        <p>Le CERT-FR recommande d'<b>inventorier les systèmes exposés</b> — services accessibles depuis Internet, plateformes d'authentification, applications essentielles — puis d'appliquer les correctifs.</p>
+        <p>La CISA impose aux agences fédérales américaines la correction de failles Synology DSM, REDCap et Apache Axis <b>au plus tard le 21 novembre</b>, après exploitation active constatée.</p>
+        <div class="chiffre-cle">Échéance de correction CISA<span class="valeur">21 nov.</span></div>
       </div>
     </div>
   </section>
@@ -250,22 +250,22 @@
     <div class="sous-titre">ANSSI, CERT-FR et grandes attaques de la semaine</div>
     <div class="cartes">
       <div class="carte">
-        <h2>NIS 2 adopté</h2>
-        <p>L'Assemblée nationale a <b>adopté la transposition</b> de NIS 2, réécrite contre l'avis du gouvernement : <b>15 000 à 18 000 entités</b> concernées dans 18 secteurs critiques.</p>
-        <p>Notification des incidents en trois temps : <b>alerte sous 24 h, notification sous 72 h, rapport final sous un mois</b> ; périmètre de contrôle de l'ANSSI « multiplié par 30 ».</p>
-        <div class="chiffre-cle">Entités concernées par NIS 2<span class="valeur">18 000</span></div>
+        <h2>Plan gouvernemental</h2>
+        <p>Le 19 novembre, le Premier ministre a présenté un plan de <b>renforcement de la cybersécurité</b> face à une menace jugée « grave et inédite » : budgets ministériels <b>fléchés vers la cyber</b>, opération Gigawatt pour le secteur énergétique.</p>
+        <p>70 % des objectifs de sécurisation de l'État devraient être atteints <b>fin 2026</b> ; <b>5 %</b> des budgets numériques des ministères seront consacrés à la cybersécurité dès 2027.</p>
+        <div class="chiffre-cle">Objectifs de sécurisation attendus fin 2026<span class="valeur">70 %</span></div>
       </div>
       <div class="carte">
-        <h2>CERT-FR / REACTIV</h2>
-        <p>Avis du CERT-FR sur <b>Chrome</b> (10 nov.) et <b>Mattermost Server</b> (6 nov.) ; bulletin d'actualité CERTFR-2026-ACT-047 (9 nov.) sur les vulnérabilités significatives.</p>
-        <p>L'opération <b>REACTIV</b> publie son point d'octobre : capacité renforcée de l'ANSSI face aux vols de données touchant les services de l'État.</p>
-        <div class="chiffre-cle">Notification NIS 2 — alerte<span class="valeur">24 h</span></div>
+        <h2>Projet de loi adopté</h2>
+        <p>L'Assemblée nationale a adopté le <b>17 novembre</b> le projet de loi « résilience des infrastructures critiques » : <b>près de 20 000 organisations</b> soumises à de nouvelles obligations (NIS 2, DORA).</p>
+        <p>L'ANSSI verra ses <b>pouvoirs de contrôle renforcés</b>, avec la priorité aux équipements connectés dont le piratage aurait des conséquences graves ; conformité visée <b>fin 2028</b>.</p>
+        <div class="chiffre-cle">Organisations concernées<span class="valeur">≈ 20 000</span></div>
       </div>
       <div class="carte">
-        <h2>Incidents en France</h2>
-        <p><b>Chaînes du froid</b> : attribution officielle à l'unité Shahid Kaveh confirmée ; <b>3 centres de transfusion sanguine</b> touchés par la vague européenne de novembre.</p>
-        <p><b>SGS / contrôle technique</b> : incident confirmé, clients informés — vigilance contre les SMS d'amendes frauduleux ; 1001RDV et ARTE également visés.</p>
-        <div class="chiffre-cle">Sites de distribution touchés (oct.)<span class="valeur">≈ 700</span></div>
+        <h2>ANSSI — collectivités &amp; OT</h2>
+        <p>Au Sénat (19 nov.), l'ANSSI et Cybermalveillance.gouv.fr ont reconnu les <b>limites de l'aide aux collectivités</b> : <b>97 % des communes</b> n'ont pas de DSI et 28 % des collectivités interrogées ne se sentent pas concernées.</p>
+        <p>L'ANSSI a aussi confirmé que des <b>petites centrales hydroélectriques</b> françaises figuraient parmi les cibles de la campagne contre les équipements industriels de froid.</p>
+        <div class="chiffre-cle">Communes sans directeur des systèmes d'information<span class="valeur">97 %</span></div>
       </div>
     </div>
   </section>
@@ -273,25 +273,25 @@
   <!-- Slide 3 : International -->
   <section class="slide" data-slide>
     <h1>🌍 À l'<span class="rouge">international</span></h1>
-    <div class="sous-titre">Exploitation active, espionnage et attaques assistées par IA</div>
+    <div class="sous-titre">Chaîne d'approvisionnement, IA offensive et intrusions aux États-Unis</div>
     <div class="cartes">
       <div class="carte">
-        <h2>Exploitations actives</h2>
-        <p>La CISA a ajouté <b>UnrealIRCd</b> à son catalogue KEV (exploitation confirmée) ; des pare-feu <b>Check Point</b> non corrigés visés via PHP2Shell pour déployer le backdoor <b>TSGA</b>.</p>
-        <p><b>Apache 2.4.71</b> publié le 11 novembre corrige la faille critique CVE-2026-119618 (mod_http2).</p>
-        <div class="chiffre-cle">Failles Microsoft corrigées ce mois<span class="valeur">≈ 1 100</span></div>
-      </div>
-      <div class="carte">
-        <h2>Espionnage SilentAir</h2>
-        <p>Un groupe d'espionnage, baptisé <b>SilentAir</b> par Enea, a intercepté appels et SMS de personnes ciblées via des <b>équipements piratés d'opérateurs mobiles asiatiques</b>.</p>
-        <p>Sources d'attaque identifiées dans <b>au moins six pays</b> d'Asie.</p>
-        <div class="chiffre-cle">Pays d'où proviennent les attaques<span class="valeur">6+</span></div>
+        <h2>Supply chain Optimizely</h2>
+        <p>Une faille d'Optimizely Experimentation a permis d'injecter du <b>JavaScript malveillant</b> (skimmers de cartes bancaires) sur des sites de grandes organisations, dont <b>CNN, BBC et Zoom</b> ; la campagne vise plusieurs fournisseurs de scripts tiers depuis septembre.</p>
+        <p>Environ <b>178 sites</b> touchés, dont une trentaine d'acteurs bancaires ou financiers.</p>
+        <div class="chiffre-cle">Sites touchés par la campagne<span class="valeur">178</span></div>
       </div>
       <div class="carte">
         <h2>Attaques assistées par IA</h2>
-        <p>Le framework de test d'intrusion IA <b>ARTEX</b> a été utilisé par des attaquants contre <b>plus de 200 organisations</b> dans 14 pays.</p>
-        <p>La vague d'attaques contre les <b>systèmes de réfrigération</b> s'étend en Belgique, Suède, Estonie, Luxembourg et au Portugal.</p>
-        <div class="chiffre-cle">Organisations visées via ARTEX<span class="valeur">200+</span></div>
+        <p>La <b>Commission européenne</b> a révélé avoir été visée fin octobre par une « <b>cybercampagne générée par l'IA</b> » (usage abusif d'un outil d'IA), détectée le 22 octobre, sans violation de données attestée à ce stade.</p>
+        <p>L'ANSSI qualifie l'IA de « <b>multiplicateur de force</b> » pour des attaques de plus en plus automatisées (phishing ciblé, pentests automatisés).</p>
+        <div class="chiffre-cle">Détection de la campagne contre la Commission<span class="valeur">22 oct.</span></div>
+      </div>
+      <div class="carte">
+        <h2>États-Unis</h2>
+        <p>Intrusions apparentes signalées au <b>ministère de l'Agriculture</b> (système de paiements aux agriculteurs) et au <b>FBI</b> (base nationale NCIC, deuxième incident depuis septembre).</p>
+        <p>Après une série de <b>pannes techniques majeures</b> (Microsoft, contrôle aérien, NSA) sans origine malveillante établie, le directeur national cyber a été limogé ; la CISA ajoute 4 failles activement exploitées à son catalogue KEV.</p>
+        <div class="chiffre-cle">Failles ajoutées au catalogue KEV<span class="valeur">4</span></div>
       </div>
     </div>
   </section>
@@ -301,17 +301,17 @@
     <h1>🔑 <span class="rouge">À retenir</span> cette semaine</h1>
     <div class="sous-titre">Les quatre messages clés de la semaine</div>
     <ul class="points">
-      <li><span class="num">1</span><div><b>Patcher immédiatement</b> — Chrome (CVE-2026-125350 exploitée), PHP, Apache et Mattermost font l'objet d'exploitations documentées : appliquer les correctifs en priorité absolue.</div></li>
-      <li><span class="num">2</span><div><b>NIS 2 adopté</b> — 15 000 à 18 000 entités françaises doivent se préparer dès maintenant : gestion des risques, sous-traitants, notification 24 h / 72 h / 1 mois.</div></li>
-      <li><span class="num">3</span><div><b>Sabotage industriel confirmé</b> — l'attribution de l'attaque des chaînes du froid acte la menace OT : inventorier, segmenter et surveiller les équipements industriels connectés.</div></li>
-      <li><span class="num">4</span><div><b>Réflexes de protection</b> — 45 % des Français ont été notifiés d'une fuite de données : MFA, mots de passe uniques et vigilance renforcée face aux arnaques de fin d'année.</div></li>
+      <li><span class="num">1</span><div><b>Patcher Java et NGINX en priorité absolue</b> — alertes CERT-FR du 18 novembre (java4shell, NGINX/HTTP/2 avec preuve de concept publique) : inventorier, corriger, et désactiver HTTP/2 en attendant.</div></li>
+      <li><span class="num">2</span><div><b>Le cadre durcit</b> — plan gouvernemental du 19 novembre et projet de loi adopté : près de 20 000 organisations soumises à de nouvelles obligations, budgets cyber fléchés, contrôles ANSSI renforcés.</div></li>
+      <li><span class="num">3</span><div><b>Sécuriser la chaîne d'approvisionnement</b> — 178 sites touchés via Optimizely : maîtriser les scripts tiers intégrés aux sites web et surveiller les modifications inattendues.</div></li>
+      <li><span class="num">4</span><div><b>L'IA amplifie la menace</b> — « multiplicateur de force » selon l'ANSSI, campagne assistée par IA contre la Commission européenne : renforcer MFA, détection et formation face aux attaques automatisées.</div></li>
     </ul>
   </section>
 </main>
 
 <footer>
   <div class="sources">
-    Sources : <a href="https://cyber.gouv.fr">ANSSI</a> · <a href="https://cert.ssi.gouv.fr">CERT-FR</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a> · presse spécialisée FR/EN (9–16 nov. 2026)
+    Sources : <a href="https://cyber.gouv.fr">ANSSI</a> · <a href="https://cert.ssi.gouv.fr">CERT-FR</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a> · presse spécialisée FR/EN (16–23 nov. 2026)
   </div>
   <div class="progression" id="progression"></div>
   <div><span class="logo-veille">VEILLE <span>CYBERSÉCURITÉ</span></span></div>
@@ -323,7 +323,7 @@
     var s = document.getElementById("semaine");
     var m = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
     var d = new Date();
-    s.textContent = "Semaine du 9 au 16 novembre 2026 — " +
+    s.textContent = "Semaine du 16 au 23 novembre 2026 — " +
       d.getDate() + " " + m[d.getMonth()] + " " + d.getFullYear() + " · " +
       d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
   }
