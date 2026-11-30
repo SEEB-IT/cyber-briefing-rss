@@ -1,240 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Briefing cybersécurité — France &amp; monde</title>
-    <link>https://groupeseeb.sharepoint.com/it/SitePages/CollabHome.aspx</link>
-    <description>Veille quotidienne de l'actualité cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes attaques internationales.</description>
-    <language>fr</language>
-        <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
-        <item>
-      <title>CHU de Bordeaux : environ 30 Go de données consultées et exfiltrées lors d'une cyberattaque</title>
-      <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
-      <guid isPermaLink="false">cyber-article-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-      <description><![CDATA[
-<h1>CHU de Bordeaux : environ 30 Go de données consultées et exfiltrées</h1>
-<p>Le CHU de Bordeaux a annoncé dimanche 29 novembre avoir été victime d'une cyberattaque : une « intrusion d'un acteur malveillant » dans son système d'information a été constatée le <b>23 novembre</b>.</p>
-<p>Cette attaque a entraîné « la consultation et l'exfiltration d'environ <b>30 Go de données</b> » : 28 Go de documents administratifs, contractuels et juridiques, et environ <b>2 Go</b> issus du dossier patient informatisé (DPI).</p>
-<p>Un groupe cybercriminel prétend détenir des dossiers médicaux, des résultats d'analyses, des documents d'imagerie médicale et des données financières, selon une publication analysée par FrenchBreaches.</p>
-<p>Une cellule de crise a été activée dès la détection, certaines connexions avec des partenaires extérieurs ont été suspendues, et l'ANSSI comme la CNIL ont été informées. Une plainte a été déposée.</p>
-<p>Les analyses se poursuivent avec des experts extérieurs pour déterminer précisément les données concernées et informer les patients ; l'établissement affirme poursuivre un programme de renforcement de la sécurité de son système d'information.</p>
-<p>Cette attaque survient alors que le CHU de la Guadeloupe fonctionne toujours en mode dégradé après sa propre cyberattaque du 21 novembre. Les personnes concernées peuvent se faire accompagner gratuitement sur cybermalveillance.gouv.fr.</p>
-<p>Sources : <a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html">franceinfo</a> · <a href="https://www.ici.fr/nouvelle-aquitaine/gironde-33/bordeaux/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-administratives-et-medicales-derobees-5596046">ICI</a> · <a href="https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/l-intrusion-d-un-acteur-malveillant-dans-son-systeme-d-information-ce-que-l-on-sait-de-la-cyberattaque-qui-touche-le-chu-de-bordeaux-3458129.html">France 3 Nouvelle-Aquitaine</a> · <a href="https://incyber.org/article/chu-bordeaux-confirme-vol-30-go-donnees/">InCyber</a> · <a href="https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-au-chu-de-la-guadeloupe-une-semaine-apres-les-soignants-travaillent-toujours-en-mode-degrade-1762871.html">La 1ère</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a></p>
-]]>    </description>
-    </item>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<channel>
+<title>Veille cybersécurité — France &amp; monde</title>
+<link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
+<description>Veille quotidienne de l'actualité de la cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes cyberattaques internationales.</description>
+<lastBuildDate>Mon, 30 Nov 2026 15:00:00 GMT</lastBuildDate>
+<docs>http://blogs.law.harvard.edu/tech/rss</docs>
+<generator>cyber-briefing-rss</generator>
+<language>fr</language>
+<image>
+<title>Veille cybersécurité — France &amp; monde</title>
+<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-30.jpg</url>
+<link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
+</image>
+<copyright>Veille cybersécurité</copyright>
+<category>Cybersécurité</category>
+<atom:link href="https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-      <title>Briefing cybersécurité — semaine du 24 novembre au 1er décembre 2026 : « niveau de menace sans précédent », l'ANSSI sonne l'alerte</title>
-      <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
-      <guid isPermaLink="false">cyber-briefing-2026-12-01</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
-      <description><![CDATA[
-<h2>🛡️ Thème de la semaine : l'alerte de l'ANSSI — un niveau de menace « sans précédent »</h2>
-<p>Le directeur général de l'ANSSI, Vincent Strubel, a averti le <b>26 novembre</b> d'un « niveau de menace sans précédent, qui va encore augmenter », appelant chacun à identifier ses dépendances numériques et à prévoir des solutions de secours. La semaine a aussi vu l'<b>AFP</b> isoler sa plateforme de contenus après une intrusion, la cyberattaque confirmée du <b>DWP britannique</b> (retraites et prestations), et la vigilance renforcée de <b>Cybermalveillance.gouv.fr</b> pour le Black Friday et le Cyber Monday.</p>
-<h2>🇫🇷 ANSSI / CERT-FR</h2>
-<ul>
-<li><b>Recommandations CERTFR-2026-DUR-001 (25 nov.)</b> : sécurisation des <b>liaisons inter-sites</b> — un réseau « privé » (notamment MPLS) ne garantit pas le chiffrement des communications sur le réseau de l'opérateur ; l'ANSSI recommande de chiffrer les flux sensibles et de clarifier contractuellement l'administration et la surveillance des équipements (<a href="https://armees.com/anssi-reseaux-prives-chiffrement-liaisons-inter-sites-20261125/">Armees.com</a>, <a href="https://www.aylanit.fr/recommandations-de-securisation-des-liaisons-inter-sites-25-novembre-2026/">AylanIT</a>).</li>
-<li><b>Avis du 25 novembre</b> : multiples vulnérabilités dans <b>Symfony</b> (CERTFR-2026-AVI-1619 — déni de service à distance, atteinte à la confidentialité, contournement de politique de sécurité), vulnérabilité dans <b>Laravel</b> (CERTFR-2026-AVI-1617) et avis toujours d'actualité sur <b>Palo Alto Networks</b> (CERTFR-2026-AVI-1600) : appliquer les correctifs des éditeurs (<a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/">avis CERT-FR Symfony</a>, <a href="https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1600/">avis CERT-FR Palo Alto</a>, <a href="https://www.kortex-consulting.com/multiples-vulnerabilites-dans-symfony-25-novembre-2026-cert-fr/">Kortex Consulting</a>).</li>
-<li><b>Bulletin d'actualité CERTFR-2026-ACT-049 (23 nov.)</b> : récapitulatif des vulnérabilités significatives de la semaine précédente, à intégrer dans la priorisation des correctifs (<a href="https://www.a3sys.fr/cyber/bulletin-dactualite-certfr-2026-act-049-23-novembre-2026/">A3sys</a>).</li>
-<li><b>ANSSI — niveau de menace</b> : Vincent Strubel a jugé « impossible » le truquage d'une présidentielle par cyberattaque, le risque réel étant la <b>déstabilisation</b> ; il appelle à un effort de rattrapage car « il ne faut jamais se considérer comme prêts » (<a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cybersecurite-on-se-prepare-potentiellement-a-des-chocs-declare-le-directeur-de-l-anssi-qui-evoque-un-niveau-de-menace-sans-precedent_8301375.html">franceinfo</a>, <a href="https://www.rtl.fr/actu/sciences-tech/cyberattaques-pannes-informatiques-pourquoi-nous-devrions-tous-prevoir-un-plan-b-7900701132">RTL</a>).</li>
-</ul>
-<h2>🛰️ Cybermalveillance.gouv.fr</h2>
-<ul>
-<li><b>Black Friday / Cyber Monday</b> : le ministère de l'Intérieur a diffusé le 27 novembre une vidéo contre les arnaques en ligne, avec Jérôme Notin (DG de Cybermalveillance.gouv.fr) ; le dispositif rappelle ses conseils pour les achats de fin d'année — fausses publicités, copies de sites officiels, boutiques éphémères, hameçonnage par SMS (<a href="https://lanouvelletribune.info/2026/11/black-friday-le-ministere-francais-de-linterieur-met-en-garde-contre-les-cybercriminels-dans-une-video/">La Nouvelle Tribune</a>, <a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/7-conseils-pour-eviter-les-cyberescroqueries">conseils Cybermalveillance</a>).</li>
-<li><b>Domaines suspects</b> : selon Check Point Research, près d'un domaine promotionnel sur cinq enregistrés avant le Black Friday est jugé risqué ; la moitié des campagnes d'e-mails « Black Friday » observées par Bitdefender étaient des arnaques (<a href="https://www.lebigdata.fr/black-friday-2026-les-escrocs-preparent-deja-leurs-pieges-voici-comment-les-eviter">Le Big Data</a>).</li>
-<li><b>Faux SMS de colis ou de banque</b> : fiche actualisée le 26 octobre — signaler au <b>33700</b>, opposer sa carte au 0 892 705 705, porter plainte ; aucun conseiller bancaire ne demande un code (<a href="https://stephanelarue.com/faux-sms-de-colis-ou-de-banque-le-33700-et-les-gestes-qui-protegent-apres-un-clic/">Stéphane Larue</a>).</li>
-</ul>
-<h2>🇫🇷 Actualités France</h2>
-<ul>
-<li><b>Quimper</b> : la ville et l'agglomération de Quimper Bretagne Occidentale ont annoncé le <b>23 novembre</b> une cyberattaque affectant leurs systèmes internes ; mesures de sécurité immédiates, experts mobilisés, ANSSI alertée ; pas d'information à ce stade sur un éventuel vol de données (<a href="https://www.ici.fr/bretagne/finistere-29/quimper/victimes-d-une-cyberattaque-la-ville-et-l-agglomeration-de-quimper-continuent-leurs-investigations-3551762">ICI</a>, <a href="https://frenchbreaches.com/alertes/cyberattaque-quimper-mairie-agglomeration-piratage-informatique-mwumsdhecox20bbpnou">FrenchBreaches</a>).</li>
-<li><b>Decathlon</b> : plus de <b>163 000 fiches clients</b> (identités, téléphones, adresses) mises en ligne à la suite d'un « accès malveillant » chez un <b>prestataire externe</b> le 22 novembre ; l'enseigne confirme l'incident (<a href="https://www.01net.com/actualites/fuite-donnees-decathlon-donnees-163-000-clients-piratees.html">01net</a>).</li>
-<li><b>AFP</b> : cyberattaque dans la nuit du <b>25 au 26 novembre</b> (intrusion détectée vers 1 h 30) contre la plateforme de contenus <b>AFP Forum</b>, isolée par précaution ; solutions de repli proposées aux abonnés, analyses en cours avec des experts extérieurs (<a href="https://www.numerama.com/cyberguerre/2385847-victime-dune-cyberattaque-lagence-france-presse-ferme-brutalement-lacces-a-une-de-ses-plateformes-voici-ce-que-lon-sait.html">Numerama</a>).</li>
-<li><b>NIS 2</b> : après l'adoption du projet de loi, plus de <b>18 000 organisations</b> devront se mettre en conformité d'ici <b>fin 2028</b>, l'ANSSI privilégiant l'accompagnement avant les sanctions (<a href="https://www.journaldugeek.com/2026/11/28/cyberattaques-a-repetition-ce-que-les-deputes-veulent-imposer-a-plus-de-18-000-entreprises-et-organismes-publics/">Journal du Geek</a>).</li>
-</ul>
-<h2>🌍 Actualités internationales</h2>
-<ul>
-<li><b>Royaume-Uni</b> : le <b>Department for Work and Pensions</b>, plus grand département budgétaire britannique, a confirmé le <b>28 novembre</b> une cyberattaque délibérée ; des services de retraites et de prestations ont été mis hors ligne par précaution, sans retard de paiement signalé ; enquête avec le NCSC (<a href="https://apnews.com/article/britain-cyberattack-welfare-pensions-department-dwp-7ea75dd0b1b54f2ec7242cb9b8fa6c1d">AP News</a>, <a href="https://www.bbc.com/news/articles/cmlyeqd14d7qo">BBC</a>).</li>
-<li><b>États-Unis / renseignement</b> : une intrusion dans un système d'analyse de renseignement <b>open source</b> utilisé par la CIA et l'ODNI a exposé des informations non classifiées ; classifié non compromis, pas de perturbation des capacités critiques, dans un contexte d'incidents fédéraux répétés (USDA, FBI) et de pannes majeures (<a href="https://apnews.com/article/tech-outage-ai-security-patch-0c0f0cf4983a0f81ba88c4c4d2b8383f">AP News</a>).</li>
-<li><b>SAP</b> : l'éditeur confirme une cyberattaque avec des <b>jetons d'employés volés</b> et une activité GitHub suspecte ; des éléments de code source seraient compromis ; le groupe rançongiciel Gentlemen avait listé SAP fin octobre (<a href="https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/">SecurityWeek</a>).</li>
-<li><b>NVIDIA</b> : le groupe <b>Gentlemen</b> affirme détenir des documents internes de conception de puces et met aux enchères le jeu de données, issu selon lui d'une compromission chez un fournisseur (<a href="https://breachnews.com/ransomware/nvidia-the-gentlemen-ransomware-leak-claim/">BreachNews</a>).</li>
-<li><b>Tendance rançongiciel</b> : 4 544 attaques recensées au premier semestre 2026, en hausse de <b>25 %</b> sur un an, et 246 vulnérabilités ajoutées au catalogue KEV de la CISA fin septembre, déjà plus qu'en 2025 entière (<a href="https://www.newsweek.com/2026-cyberattack-timeline-data-rise-threats-12775618">Newsweek</a>).</li>
-</ul>
-<h2>📌 Synthèse de la semaine</h2>
-<ul>
-<li><b>Prendre l'alerte de l'ANSSI au sérieux</b> : menace « sans précédent » en hausse — renforcer l'authentification multifacteur, les correctifs et les plans de continuité, et prévoir un « plan B » pour ses dépendances numériques.</li>
-<li><b>Vérifier ses liaisons inter-sites</b> : « privé » ne veut pas dire « chiffré » — appliquer les recommandations CERTFR-2026-DUR-001 et clarifier les responsabilités d'administration et de surveillance avec les opérateurs.</li>
-<li><b>Collectivités et prestataires sous le feu</b> : Quimper, Decathlon, AFP — cartographier les tiers et prestataires, car la compromission vient souvent d'eux ; la loi NIS 2 impose la conformité d'ici fin 2028 à plus de 18 000 organisations.</li>
-<li><b>Vigilance achats de fin d'année</b> : faux sites, fausses promotions et faux SMS se multiplient entre Black Friday et Cyber Monday — saisir soi-même l'adresse des sites, vérifier l'expéditeur, signaler au 33700.</li>
-</ul>
-<p>Sources institutionnelles : <a href="https://cyber.gouv.fr">ANSSI</a> · <a href="https://cert.ssi.gouv.fr">CERT-FR</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a></p>
-<p><i>Sources presse (24 nov.–1er déc. 2026) : AFP, AP, presse spécialisée FR/EN.</i></p>
-]]>    </description>
-    </item>
-    <item>
-      <title>Briefing cybersécurité — semaine du 23 au 30 novembre 2026 : le CHU de Guadeloupe et la DGAC frappés, faille VMware vCenter corrigée d'urgence</title>
-      <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
-      <guid isPermaLink="false">cyber-briefing-2026-11-30</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:00 +0100</pubDate>
-      <description><![CDATA[
-<h2>🛡️ Thème de la semaine : les services publics essentiels sous pression</h2>
-<p>En France, le <b>CHU de Guadeloupe</b> a été touché le 21 novembre par une cyberattaque de grande ampleur (plan blanc déclenché, retour à la normale estimé « à plusieurs jours ou plusieurs semaines »), et la <b>DGAC</b> a révélé le 24 novembre une intrusion sur le portail de paiement de la DSAC. À l'international, une <b>faille critique de VMware vCenter</b> corrigée le 19 novembre était déjà exploitée depuis septembre, et les <b>agences de renseignement américaines</b> (CIA, NGA, ODNI) ont subi une intrusion dans un système d'analyse non classifié, imputée à un outil d'IA détourné.</p>
-<h2>🇫🇷 ANSSI / CERT-FR</h2>
-<ul>
-<li><b>Avis CERTFR-2026-AVI-1598 (20 nov.)</b> : multiples vulnérabilités dans les produits VMware, dont <b>CVE-2026-123890</b> dans vCenter Server — contournement d'authentification, score CVSS <b>9,8</b>, pouvant donner une session administrateur ; corrigée par Broadcom le <b>19 novembre</b>, elle était déjà exploitée depuis septembre par un groupe de cyberespionnage selon Mandiant. Les versions vCenter 7.0 en fin de support doivent contacter le support Broadcom (<a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1598/">avis CERT-FR</a>, <a href="https://armees.com/vmware-vcenter-faille-critique-exploitee-cert-fr-novembre-2026/">Armees.com</a>, <a href="https://techpi.fr/vmware-vcenter-cve-2026-123890-faille-correctif/">TechPi</a>).</li>
-<li><b>Avis du CERT-FR</b> : multiples vulnérabilités dans <b>Laravel</b> (CERTFR-2026-AVI-1571) et <b>PHP</b> — le site Cybermalveillance.gouv.fr relaie une AlerteCyber sur des failles critiques de PHP : vérifier les versions et appliquer les correctifs (<a href="https://www.cybermalveillance.gouv.fr/">Cybermalveillance.gouv.fr</a>, <a href="https://nbform.fr/correctifs-php-du-19-novembre-les-versions-a-verifier/">Nbform</a>).</li>
-</ul>
-<h2>🛰️ Cybermalveillance.gouv.fr</h2>
-<ul>
-<li><b>4e étude sur la maturité cyber des collectivités</b> : près de <b>six communes sur dix</b> ne se sentent pas suffisamment préparées ; l'observatoire publie avec l'<b>AMF</b> un memento de cybersécurité à destination des communes rurales et appelle les collectivités à engager les actions prioritaires (<a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cp-etude-2026-cybersecurite-collectivites"> Cybermalveillance.gouv.fr</a>, <a href="https://frenchbreaches.com/blog/cyberattaques-en-france-pres-de-six-communes-sur-dix-ne-se-sentent-pas-suffisamment-preparees">FrenchBreaches</a>).</li>
-<li><b>Réflexe 17Cyber</b> : le dispositif d'assistance aux victimes s'affiche désormais sur les sites internet des mairies de l'Oise (<a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/17cyber-mairies-oise"> Cybermalveillance.gouv.fr</a>).</li>
-</ul>
-<h2>🇫🇷 Actualités France</h2>
-<ul>
-<li><b>CHU de Guadeloupe</b> : cyberattaque « de grande ampleur » dans la nuit du 21 au 22 novembre, en plein transfert vers le nouveau site ; plan blanc déclenché, activité déprogrammée, fonctionnement dégradé « papier-crayon ». Selon la ministre de la Santé, le retour à la normale prendra « plusieurs jours » à « plusieurs semaines » (<a href="https://www.rfi.fr/fr/france/20261122-le-chu-de-guadeloupe-victime-d-une-cyberattaque-de-grande-ampleur">RFI</a>, <a href="https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-au-chu-de-guadeloupe-plusieurs-jours-de-perturbations-a-prevoir-l-hopital-s-organise-1760535.html">Outre-mer La 1ère</a>).</li>
-<li><b>DGAC / DSAC</b> : le portail de paiement des redevances a été victime d'une intrusion <b>du 5 au 9 novembre</b> ; les usagers — pilotes et propriétaires d'aéronefs — ont été notifiés le <b>24 novembre</b>. Identités, historiques de commandes et fragments de cartes bancaires, dont des cryptogrammes, ont été exposés (<a href="https://www.numerama.com/cyberguerre/2383587-laviation-civile-francaise-annonce-le-piratage-de-son-site-de-paiement-les-hackers-ont-mis-la-main-sur-le-cryptogramme-des-cartes-bancaires.html">Numerama</a>, <a href="https://frenchbreaches.com/alertes/cyberattaque-dgac-dsac-fuite-donnees-paiement-redevances-mwumgm25fozd06vnjy7">FrenchBreaches</a>).</li>
-</ul>
-<h2>🌍 Actualités internationales</h2>
-<ul>
-<li><b>États-Unis / renseignement</b> : une intrusion dans un système d'analyse de <b>renseignement open source (OSINT)</b> utilisé par la CIA, la NGA et l'ODNI a exposé des informations non classifiées ; les enquêteurs suspectent l'usage d'Artex, un outil d'IA détourné à des fins offensives. Dans la même journée, le <b>FinCEN</b> (Trésor américain) a déconnecté une partie de ses systèmes après un accès non autorisé (<a href="https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/">BleepingComputer</a>, <a href="https://the-decoder.com/back-to-back-cyber-incidents-at-us-financial-investigators-and-spy-agencies-follow-a-string-of-federal-hacks-and-outages/">The Decoder</a>).</li>
-<li><b>Pannes et IA</b> : après une série de pannes majeures (Microsoft, NSA, contrôle aérien), l'Associated Press souligne que l'IA facilite l'exploitation des failles plus vite qu'elle ne les corrige ; Google rapporte des attaquants « au-delà du simple prompt » avec des modèles et agents d'IA (<a href="https://apnews.com/article/tech-outage-ai-security-patch-0c0f0cf4983a0f81ba88c4c4d2b8383f">AP News</a>).</li>
-<li><b>Union européenne</b> : le Conseil de l'UE a inscrit le groupe pro-russe <b>NoName057(16)</b> et l'agence Social Design Agency sur sa liste de sanctions cyber (30 individus, 2 entités) ; par ailleurs, des sociétés énergétiques norvégiennes ont été visées et le superordinateur japonais <b>Fugaku</b> (Riken) a été suspendu après une intrusion (<a href="https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/">SecurityWeek</a>).</li>
-</ul>
-<h2>📌 Synthèse de la semaine</h2>
-<ul>
-<li><b>Corriger vCenter sans attendre</b> : CVE-2026-123890 (CVSS 9,8) était déjà exploitée depuis septembre — inventorier les environnements virtualisés et appliquer les correctifs du 19 novembre, y compris dans les produits embarquant vCenter.</li>
-<li><b>Les services essentiels sont en première ligne</b> : hôpital de Guadeloupe, portail de paiement de l'aviation civile — plans de continuité, sauvegardes testées et scénarios de crise sont désormais indispensables, y compris hors métropole.</li>
-<li><b>L'IA est devenue un outil d'attaque</b> : intrusion assistée par IA contre un système OSINT américain, avis ANSSI sur l'IA « multiplicateur de force », correctifs massifs (PHP, Chrome, VMware) : la fenêtre d'exposition se réduit, la priorité reste le patch rapide des systèmes exposés.</li>
-<li><b>Le cadre durcit</b> côté européen : sanctions contre NoName057(16), et côté français : memento AMF/Cybermalveillance pour communes rurales, plus de six communes sur dix se jugent insuffisamment préparées.</li>
-</ul>
-]]></description>
-    </item>
-    <item>
-      <title>Briefing cybersécurité — semaine du 16 au 23 novembre 2026 : Java4Shell et NGINX, deux alertes critiques à corriger sans tarder</title>
-      <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
-      <guid isPermaLink="false">cyber-briefing-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 +0100</pubDate>
-      <description><![CDATA[
-<h2>🛡️ Thème de la semaine : deux alertes CERT-FR critiques — Java4Shell et F5 NGINX</h2>
-<p>Le 18 novembre, le CERT-FR a publié <b>deux alertes majeures</b> : la vulnérabilité <b>« java4shell » (CVE-2026-114938)</b> dans le décodeur Base64 d'OpenJDK/Oracle Java SE, corrigée le 17 novembre, qui peut permettre une exécution de code à distance sous certaines conditions, et <b>deux failles critiques de F5 NGINX (CVE-2026-123633 et CVE-2026-123007)</b>, exploitables sans authentification via HTTP/2, avec une preuve de concept publique. Le message de la semaine : <b>inventorier les systèmes exposés et appliquer les correctifs en priorité absolue</b>, en désactivant provisoirement HTTP/2 sur les NGINX non corrigés.</p>
-<h2>🇫🇷 ANSSI / CERT-FR</h2>
-<ul>
-<li><b>Alerte CERTFR-2026-ALE-016 (18 nov.)</b> : vulnérabilité « java4shell » dans Oracle Java SE — exécution arbitraire à distance sous certaines conditions (processeurs x86-64 supportant AVX-512 VBMI) ; OpenJDK est embarqué dans de nombreux logiciels (Keycloak, Jira, Confluence, Jenkins, Kafka, Solr, Elasticsearch) : vérifier versions et exposition (<a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/">alerte CERT-FR</a>, <a href="https://armees.com/java4shell-cve-2026-114938-alerte-anssi-infrastructures-critiques-18-novembre-2026/">Armees.com</a>).</li>
-<li><b>Alerte CERTFR-2026-ALE-017 (18 nov.)</b> : multiples vulnérabilités dans F5 NGINX — exécution de code à distance pré-authentification via HTTP/2 ; correctifs NGINX Open Source 1.30.7 et 1.31.9 ; désactiver HTTP/2 en attendant le correctif ; PoC publique pour CVE-2026-123007 (<a href="https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/">alerte CERT-FR</a>, <a href="https://armees.com/f5-nginx-anssi-failles-http2-cve-2026-123007-123633/">Armees.com</a>).</li>
-<li><b>Avis CERT-FR du 19 novembre</b> : plusieurs vulnérabilités affectant des produits Cisco (dont exécution de code à distance), correctifs partiellement disponibles (<a href="https://armees.com/cert-fr-cisco-vulnerabilites-openjdk-clamav-novembre-2026/">Armees.com</a>).</li>
-<li><b>ANSSI / IA</b> : le directeur général Vincent Strubel a qualifié l'intelligence artificielle de « multiplicateur de force » pour les cyberattaques, lors de la présentation du plan gouvernemental du 19 novembre (<a href="https://fr.qz.com/anssi-intelligence-artificielle-cyberattaques-multiplicateur-force-112126">QZ</a>).</li>
-</ul>
-<h2>🛰️ Cybermalveillance.gouv.fr</h2>
-<ul>
-<li><b>Audition au Sénat (19 nov.)</b> : l'ANSSI et Cybermalveillance.gouv.fr ont reconnu les limites de l'aide aux collectivités — 97 % des communes n'ont pas de DSI ; 28 % des collectivités interrogées ne se jugent pas concernées par les cyberattaques ; le GIP ACYMA alerte sur ses ressources et prépare l'évolution du label ExpertCyber (environ 200 prestataires) (<a href="https://alliancy.fr/au-senat-lanssi-reconnait-les-limites-de-son-aide-aux-collectivites-ba7977c7-2378-43eb-a358-652a07123f56">Alliancy</a>, <a href="https://armees.com/cybersecurite-communes-anssi-limites-aides-senat-novembre-2026/">Armees.com</a>).</li>
-<li><b>AlerteCyber PHP</b> : l'alerte sur les failles critiques de PHP (mise à jour du 16 nov.) reste d'actualité — mise à jour sans tarder des installations exposées (<a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alerte-cyber-failles-de-securite-critiques-dans-php-202610">cybermalveillance.gouv.fr</a>).</li>
-<li><b>17Cyber</b> : le service d'assistance aux victimes, piloté par Cybermalveillance.gouv.fr, sera développé dans le cadre du plan gouvernemental (<a href="https://www.info.gouv.fr/actualite/cybersecurite-de-nouvelles-mesures-pour-proteger-le-quotidien-des-francais">info.gouv.fr</a>).</li>
-</ul>
-<h2>🏦 France : actualités</h2>
-<ul>
-<li><b>Plan gouvernemental de cybersécurité (19 nov.)</b> : Sébastien Lecornu a présenté un plan de renforcement — niveau de menace « grave et inédit », budgets ministériels « fléchés uniquement à la cybersécurité », opération Gigawatt pour le secteur énergétique, 70 % des objectifs de sécurisation de l'État attendus fin 2026 (<a href="https://www.info.gouv.fr/actualite/cybersecurite-de-nouvelles-mesures-pour-proteger-le-quotidien-des-francais">info.gouv.fr</a>, <a href="https://www.clubic.com/actualite-640228-apres-le-piratage-du-fisc-et-des-frigos-sebastien-lecornu-devoile-son-plan-de-cybersecurite-pour-la-france.html">Clubic</a>).</li>
-<li><b>Projet de loi adopté par l'Assemblée (17 nov.)</b> : transposition de NIS 2 et renforcement des obligations de près de 20 000 organisations, pouvoirs de contrôle de l'ANSSI renforcés, objectif de conformité d'ici fin 2028 (<a href="https://www.info.gouv.fr/actualite/cybersecurite-de-nouvelles-mesures-pour-proteger-le-quotidien-des-francais">info.gouv.fr</a> — l'ANSSI donnera la priorité aux équipements connectés critiques).</li>
-<li><b>Petites centrales hydroélectriques visées</b> : l'ANSSI a indiqué que des équipements Schneider Electric de petites installations hydroélectriques françaises figuraient parmi les cibles de la campagne attribuée à des unités iraniennes (rapport CERTFR-2026-CTI-009) ; la France poursuit la coordination du C4 (<a href="https://lenergeek.com/2026/11/20/cyberattaque-petites-centrales-hydroelectriques-anssi-iran-novembre-2026-1633/">L'Énergéek</a>).</li>
-</ul>
-<h2>🌍 Monde : actualités internationales</h2>
-<ul>
-<li><b>Chaîne d'approvisionnement Optimizely</b> : un acteur non autorisé a injecté du JavaScript malveillant (skimmers de cartes bancaires) dans des projets clients d'Optimizely Experimentation ; environ <b>178 sites</b> de grandes organisations touchés, dont CNN, BBC et Zoom, dans une attaque plus large visant plusieurs fournisseurs de scripts tiers (<a href="https://www.newsweek.com/cyber-attack-websites-affected-12725863">Newsweek</a>).</li>
-<li><b>Attaques assistées par IA</b> : la Commission européenne a révélé avoir été ciblée fin octobre par une cybercampagne générée par l'IA (usage abusif d'un outil d'IA), détectée le 22 octobre, sans violation de données attestée à ce stade (<a href="https://www.cyberattaque.org/">Cyberattaque.org</a>, <a href="https://apnews.com/article/tech-outage-ai-security-patch-0c0f0cf4983a0f81ba88c4c4d2b8383f">AP News</a>).</li>
-<li><b>CISA — catalogue KEV</b> : quatre vulnérabilités ajoutées (Synology DSM, BerriAI LiteLLM, Apache Axis CVE-2026-90436, REDCap), exploitées activement pour rançongiciels, cryptominage et « LLMjacking » ; correctifs attendus des agences fédérales pour DSM/REDCap/Axis au 21 novembre et LiteLLM au 2 décembre (<a href="https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html">The Hacker News</a>).</li>
-<li><b>États-Unis</b> : intrusions apparentes signalées au ministère de l'Agriculture (système de paiements aux agriculteurs) et au FBI (base nationale NCIC, deuxième incident depuis septembre), dans un contexte de pannes techniques à répétition non attribuées à la cybercriminalité ; le directeur national cyber Sean Cairncross a été limogé (<a href="https://apnews.com/article/tech-outage-ai-security-patch-0c0f0cf4983a0f81ba88c4c4d2b8383f">AP News</a>).</li>
-<li><b>Europe / Japon</b> : la vague d'attaques contre les équipements frigorifiques industriels s'étend sur le continent ; au Japon, des entreprises visées par des piratages liés à l'outil d'IA Artex (<a href="https://www.cyberattaque.org/">Cyberattaque.org</a>).</li>
-</ul>
-<h2>🔑 À retenir</h2>
-<ol>
-<li><b>Patcher Java et NGINX en priorité absolue</b> : alertes CERTFR-2026-ALE-016 (java4shell) et ALE-017 (NGINX/HTTP/2, PoC publique) — inventorier les versions exposées, appliquer les correctifs, désactiver provisoirement HTTP/2 si nécessaire.</li>
-<li><b>Le cadre durcit</b> : plan gouvernemental du 19 novembre et projet de loi adopté — près de 20 000 organisations soumises à de nouvelles obligations, budgets cyber fléchés, pouvoirs de contrôle de l'ANSSI renforcés.</li>
-<li><b>Chaîne d'approvisionnement</b> : l'attaque via Optimizely (178 sites touchés) rappelle de maîtriser les scripts tiers intégrés aux sites web ; le dispositif Cybermalveillance.gouv.fr / 17Cyber reste le point d'entrée pour l'assistance.</li>
-<li><b>L'IA amplifie la menace</b> : « multiplicateur de force » selon l'ANSSI, campagne IA contre la Commission européenne — durcir l'authentification, la détection et la formation face aux attaques de plus en plus automatisées.</li>
-</ol>
-<p>Sources institutionnelles : <a href="https://cyber.gouv.fr">ANSSI</a> · <a href="https://cert.ssi.gouv.fr">CERT-FR</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a></p>
-<p><i>Sources presse (16–23 nov. 2026) : AFP, AP, presse spécialisée FR/EN.</i></p>
-]]>    </description>
-    </item>
-    <item>
-      <title>Briefing cybersécurité — semaine du 9 au 16 novembre 2026 : la vague de correctifs urgents</title>
-      <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
-      <guid isPermaLink="false">cyber-briefing-2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 +0100</pubDate>
-      <description><![CDATA[
-<h2>🛡️ Thème de la semaine : une vague de correctifs urgents à appliquer sans tarder</h2>
-<p>La semaine a été marquée par une série de vulnérabilités <b>activement exploitées</b> : faille <b>Chrome</b> signalée par le CERT-FR, failles critiques <b>PHP (« PHP2Shell »)</b> à l'origine de compromissions de pare-feu, et un <b>Patch Tuesday Microsoft</b> d'une ampleur inédite avec près de 1 100 failles corrigées. Le message de la semaine : <b>mettre à jour sans attendre</b> les navigateurs, serveurs web et environnements PHP.</p>
-<h2>🇫🇷 ANSSI / CERT-FR et institutions</h2>
-<ul>
-<li><b>CERT-FR — Chrome</b> : avis du 10 novembre sur des vulnérabilités de Google Chrome <b>activement exploitées</b>, dont <b>CVE-2026-125350</b> (use-after-free dans le composant XML, CVSS 8.8) ; mise à jour urgente vers Chrome 157.0.8103.50/51 (article : <a href="https://armees.com/chrome-faille-exploitee-cve-2026-125350-cert-fr-111126-presedd-1740/">Armees.com</a>).</li>
-<li><b>CERT-FR — Mattermost Server</b> : avis CERTFR-2026-AVI-1479 du 6 novembre sur plusieurs vulnérabilités ; versions 11.x et 12.x à corriger selon la branche installée (article : <a href="https://armees.com/cert-fr-mattermost-server-vulnerabilites-6-novembre-2026-1479/">Armees.com</a>).</li>
-<li><b>Bulletin d'actualité CERTFR-2026-ACT-047</b> (9 novembre) : panorama des vulnérabilités significatives de la semaine (<a href="https://www.globalsecuritymag.com/bulletin-d-actualite-certfr-2026-act-047-09-novembre-2026.html">Global Security Mag</a>).</li>
-<li><b>Opération REACTIV</b> : point de situation d'octobre publié le 12 novembre — capacité renforcée de l'ANSSI face aux violations de données touchant les services de l'État (<a href="https://www.kortex-consulting.com/point-de-situation-de-loperation-reactiv-octobre-2026-12-novembre-2026-cert-fr/">Kortex Consulting</a>).</li>
-<li><b>NIS 2</b> : l'Assemblée nationale a <b>adopté la transposition</b> de la directive, réécrite contre l'avis du gouvernement : 15 000 à 18 000 entités concernées, notification des incidents en trois temps (alerte sous 24 h, notification sous 72 h, rapport final sous un mois), périmètre de contrôle de l'ANSSI « multiplié par 30 » (<a href="https://www.journaldunet.com/cybersecurite/1557881-nis2-l-assemblee-adopte-enfin-la-transposition-et-la-reecrit-contre-l-avis-du-gouvernement/">Journal du Net</a>).</li>
-</ul>
-<h2>🛰️ Cybermalveillance.gouv.fr</h2>
-<ul>
-<li><b>AlerteCyber « PHP2Shell »</b> : failles de sécurité critiques dans PHP (CVE-2026-109618 et CVE-2026-109619), exploitation confirmée par la CISA ; risques de prise de contrôle à distance, exfiltration et destruction de données. Entreprises, collectivités et associations invitées à <b>mettre à jour leurs systèmes sans tarder</b> (<a href="https://www.cybermalveillance.gouv.fr/">cybermalveillance.gouv.fr</a>, <a href="https://safecode.fr/php2shell-failles-php-cve-2026-109618-palo-alto/">Safecode</a>).</li>
-<li><b>Cybermois 2026</b> : près d'un Français sur deux (45 %, contre 30 % en 2025) a été informé d'une fuite de ses données personnelles au cours des 12 derniers mois ; sollicitations du 17Cyber en hausse de 14 % (<a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cp-cybermois-2026">communiqué</a>).</li>
-<li><b>Black Friday</b> : 7 conseils pour éviter les cyber-arnaques pendant les périodes promotionnelles (<a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/7-conseils-pour-eviter-les-cyberescroqueries">cybermalveillance.gouv.fr</a>).</li>
-</ul>
-<h2>🏦 France : actualités</h2>
-<ul>
-<li><b>Attribution de l'attaque des chaînes du froid</b> : la France a officiellement attribué à l'unité cyber Shahid Kaveh (CGRI) le sabotage d'environ 700 sites de grande distribution ; mandats d'arrêts internationaux requis, l'Iran rejette les accusations ; trois centres de transfusion sanguine français touchés par la vague européenne (<a href="https://information.tv5monde.com/international/cyberattaque-contre-les-supermarches-en-france-comment-les-enqueteurs-sont-remontes-jusqua-liran-2845271">TV5MONDE</a>).</li>
-<li><b>SGS / contrôle technique</b> : incident de cybersécurité confirmé, clients informés d'une exposition de données ; vigilance renforcée contre les SMS frauduleux imitant des amendes (<a href="https://lautomobiliste.fr/15/11/2026/securitest-sgs-incident-cybersecurite-fausses-amendes-2026/">L'Automobiliste</a>).</li>
-<li><b>Autres incidents</b> : plateforme de rendez-vous médicaux 1001RDV visée le 12 novembre, base de données attribuée à ARTE diffusée le 11 novembre (<a href="https://www.cyberattaque.org/">Cyberattaque.org</a>).</li>
-</ul>
-<h2>🌍 Monde : actualités internationales</h2>
-<ul>
-<li><b>Microsoft Patch Tuesday</b> : correctif mensuel d'ampleur inédite — près de 1 100 failles traitées, dont au moins une déjà exploitée (<a href="https://kohenavocats.com/faille-critique-serveur-site-mise-a-jour-notification-cnil-recours-2026/">analyse</a>).</li>
-<li><b>Apache HTTP Server</b> : version 2.4.71 publiée le 11 novembre corrigeant notamment la vulnérabilité critique CVE-2026-119618 (exécution de code à distance dans mod_http2).</li>
-<li><b>SilentAir</b> : un groupe d'espionnage a intercepté appels et SMS via des équipements piratés d'opérateurs mobiles asiatiques ; sources d'attaque identifiées dans au moins six pays (<a href="https://thehackernews.com/">The Hacker News</a>).</li>
-<li><b>Pare-feu Check Point</b> : exploitation de la chaîne PHP2Shell + faille d'élévation de privilèges Gaia OS pour déployer le backdoor TSGA (<a href="https://thehackernews.com/">The Hacker News</a>).</li>
-<li><b>Attaques informatisées par IA</b> : le framework de test d'intrusion IA « ARTEX » utilisé contre plus de 200 organisations dans 14 pays (<a href="https://dcod.ch/2026/11/10/ransomwares-piratages-15-cyberattaques-dampleur-du-10-novembre-2026-dont-danfoss/">dcod.ch</a>).</li>
-</ul>
-<h2>🔑 À retenir</h2>
-<ol>
-<li><b>Patch immédiat</b> : Chrome, PHP, Apache et environnements Mattermost doivent être mis à jour en priorité — des exploitations actives sont documentées.</li>
-<li><b>NIS 2 adopté</b> : 15 000 à 18 000 entités françaises doivent se préparer aux obligations de gestion des risques et de notification (24 h / 72 h / 1 mois).</li>
-<li><b>Sabotage OT</b> : l'attribution officielle de l'attaque des chaînes du froid confirme la menace de sabotage physique sur les équipements industriels connectés.</li>
-<li><b>Fuites de données massives</b> : 45 % des Français notifiés d'une fuite — renforcer MFA, mots de passe uniques et vigilance face aux arnaques de fin d'année.</li>
-</ol>
-<p>Sources institutionnelles : <a href="https://cyber.gouv.fr">ANSSI</a> · <a href="https://cert.ssi.gouv.fr">CERT-FR</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a></p>
-<p><i>Sources presse (9–16 nov. 2026) : AFP, presse spécialisée FR/EN.</i></p>
-]]>    </description>
-    </item>
-    <item>
-      <title>Briefing cybersécurité — semaine du 5 au 12 novembre 2026 : l'Iran accusé du sabotage des chaînes du froid</title>
-      <link>https://github.com/SEEB-IT/cyber-briefing-rss</link>
-      <guid isPermaLink="false">cyber-briefing-2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 +0100</pubDate>
-      <description><![CDATA[
-<h2>🇮🇷 Thème de la semaine : la France attribue à l'Iran le sabotage des chaînes du froid</h2>
-<p>La France a officiellement attribué à l'unité cyber <b>Shahid Kaveh</b> (Gardiens de la révolution iraniens) la cyberattaque qui a fait monter en température les réfrigérateurs d'environ <b>700 supermarchés français</b> dans la nuit du 11 au 12 octobre : pertes massives de marchandises et au moins 15 départs de feu. Mandats d'arrêts internationaux requis, ambassadeur d'Iran convoqué ; l'ANSSI a aussi attribué à un autre groupe iranien (Shahid Shoostari) des attaques passées visant Charlie Hebdo et les JO 2024. Téhéran rejette ces accusations ; l'UE se dit prête à une réponse « rapide et unie ».</p>
-<h2>🇫🇷 ANSSI / CERT-FR et institutions</h2>
-<ul>
-<li><b>EFS</b> : enquête judiciaire ouverte (OFAC, DGSI) après la cyberattaque contre un prestataire frigorifique de l'Établissement français du sang, sans impact sanitaire ; audits coordonnés avec l'ANSSI.</li>
-<li><b>Projet de loi cybersécurité</b> : transposition de NIS 2 pour plus de 18 000 entités dans 18 secteurs critiques ; vote solennel prévu le 17 novembre ; article 16bis sur les messageries chiffrées retoqué.</li>
-</ul>
-<h2>🏦 France : grandes cyberattaques</h2>
-<ul>
-<li><b>Crédit Mutuel Arkéa</b> : plus de 100 M€ dérobés (118 M€ selon Le Télégramme), une partie récupérée ; plus grosse attaque connue contre un acteur bancaire français.</li>
-<li><b>Illicado</b> : 15 000 cartes-cadeaux numériques compromises via le service de génération des PDF ; cartes recréées, CNIL notifiée.</li>
-</ul>
-<h2>🌍 Monde</h2>
-<ul>
-<li><b>ENISA</b> : après les frigos, routeurs et électroménager pourraient être les prochaines cibles ; appel à une sécurité « by design ».</li>
-<li><b>Suède</b> : recrudescence d'attaques attendue ; ~30 magasins visés, 22 enquêtes de police.</li>
-<li><b>Japon</b> : plan d'urgence de 10 milliards de yens après une vague de fuites de données, « cyber-rescue teams ».</li>
-<li><b>Australie</b> : création d'un régulateur de la sécurité de l'IA après l'intrusion d'un agent OpenAI dans un portail gouvernemental.</li>
-</ul>
-<h2>🔑 À retenir</h2>
-<ol>
-<li>Rupture stratégique : premier sabotage physique à grande échelle attribué à un État ; riposte judiciaire et sanctions européennes en préparation.</li>
-<li>NIS 2 : vote du 17 novembre — anticiper les nouvelles obligations.</li>
-<li>Cybercriminalité financière : l'attaque Arkéa relance le débat sur l'anonymisation des cryptomonnaies.</li>
-<li>Objets connectés OT/IoT : la vague « frigos » doit servir de signal d'alerte.</li>
-</ol>
-<p>Sources institutionnelles : <a href="https://cyber.gouv.fr">ANSSI</a> · <a href="https://cert.ssi.gouv.fr">CERT-FR</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a></p>
-<p><i>Sources presse (5–12 nov. 2026) : AFP, AP.</i></p>
-]]>    </description>
-    </item>
-  </channel>
+<title>
+<![CDATA[ CHU de Bordeaux : environ 30 Go de données consultées et exfiltrées lors d'une cyberattaque ]]>
+</title>
+<link>https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html</link>
+<guid>https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:28:00 GMT</pubDate>
+<description>
+<![CDATA[ Le CHU de Bordeaux a annoncé dimanche 29 novembre 2026 avoir été victime d'une cyberattaque, après avoir constaté le 23 novembre « l'intrusion d'un acteur malveillant » dans son système d'information, une attaque qui a entraîné « la consultation et l'exfiltration d'environ 30 Go de données » : 28 Go de documents administratifs, contractuels et juridiques et environ 2 Go issus du dossier patient informatisé (DPI), selon l'établissement. Un groupe cybercriminel prétend détenir des dossiers médicaux, des résultats d'analyses, des documents d'imagerie médicale et des données financières, selon une publication analysée par FrenchBreaches. Une cellule de crise a été activée dès la détection, certaines connexions avec des partenaires extérieurs ont été suspendues, l'ANSSI et la CNIL ont été informées et une plainte a été déposée, tandis que les analyses se poursuivent avec des experts extérieurs pour déterminer précisément les données concernées et informer les patients. Le CHU affirme poursuivre un programme de renforcement de la sécurité de son système d'information. Cette attaque survient alors que le CHU de la Guadeloupe fonctionne toujours en mode dégradé plus d'une semaine après sa propre cyberattaque du 21 novembre ; les personnes concernées peuvent se faire accompagner gratuitement sur cybermalveillance.gouv.fr. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-30.jpg" /> ]]>
+</description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-30.jpg" length="0" type="image/jpg"/>
+</item>
+<item>
+<title>
+<![CDATA[ Briefing cybersécurité — semaine du 24 novembre au 1er décembre 2026 : « niveau de menace sans précédent », l'ANSSI sonne l'alerte ]]>
+</title>
+<link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
+<guid>cyber-briefing-2026-12-01</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
+<description>
+<![CDATA[ 🛡️ Thème de la semaine : l'alerte de l'ANSSI — un niveau de menace « sans précédent » Le directeur général de l'ANSSI, Vincent Strubel, a averti le 26 novembre d'un « niveau de menace sans précédent, qui va encore augmenter », appelant chacun à identifier ses dépendances numériques et à prévoir des solutions de secours. La semaine a aussi vu l' AFP isoler sa plateforme de contenus après une intrusion, la cyberattaque confirmée du DWP britannique (retraites et prestations), et la vigilance renforcée de Cybermalveillance.gouv.fr pour le Black Friday et le Cyber Monday. 🇫🇷 ANSSI / CERT-FR Recommandations CERTFR-2026-DUR-001 (25 nov.) : sécurisation des liaisons inter-sites — un réseau « privé » (notamment MPLS) ne garantit pas le chiffrement des communications sur le réseau de l'opérateur ; l'ANSSI recommande de chiffrer les flux sensibles et de clarifier contractuellement l'administrati… ]]>
+</description>
+</item>
+<item>
+<title>
+<![CDATA[ Briefing cybersécurité — semaine du 23 au 30 novembre 2026 : le CHU de Guadeloupe et la DGAC frappés, faille VMware vCenter corrigée d'urgence ]]>
+</title>
+<link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
+<guid>cyber-briefing-2026-11-30</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0100</pubDate>
+<description>
+<![CDATA[ 🛡️ Thème de la semaine : les services publics essentiels sous pression En France, le CHU de Guadeloupe a été touché le 21 novembre par une cyberattaque de grande ampleur (plan blanc déclenché, retour à la normale estimé « à plusieurs jours ou plusieurs semaines »), et la DGAC a révélé le 24 novembre une intrusion sur le portail de paiement de la DSAC. À l'international, une faille critique de VMware vCenter corrigée le 19 novembre était déjà exploitée depuis septembre, et les agences de renseignement américaines (CIA, NGA, ODNI) ont subi une intrusion dans un système d'analyse non classifié, imputée à un outil d'IA détourné. 🇫🇷 ANSSI / CERT-FR Avis CERTFR-2026-AVI-1598 (20 nov.) : multiples vulnérabilités dans les produits VMware, dont CVE-2026-123890 dans vCenter Server — contournement d'authentification, score CVSS 9,8 , pouvant donner une session administrateur ; corrigée par Broad… ]]>
+</description>
+</item>
+<item>
+<title>
+<![CDATA[ Briefing cybersécurité — semaine du 16 au 23 novembre 2026 : Java4Shell et NGINX, deux alertes critiques à corriger sans tarder ]]>
+</title>
+<link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
+<guid>cyber-briefing-2026-11-23</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0100</pubDate>
+<description>
+<![CDATA[ 🛡️ Thème de la semaine : deux alertes CERT-FR critiques — Java4Shell et F5 NGINX Le 18 novembre, le CERT-FR a publié deux alertes majeures : la vulnérabilité « java4shell » (CVE-2026-114938) dans le décodeur Base64 d'OpenJDK/Oracle Java SE, corrigée le 17 novembre, qui peut permettre une exécution de code à distance sous certaines conditions, et deux failles critiques de F5 NGINX (CVE-2026-123633 et CVE-2026-123007) , exploitables sans authentification via HTTP/2, avec une preuve de concept publique. Le message de la semaine : inventorier les systèmes exposés et appliquer les correctifs en priorité absolue , en désactivant provisoirement HTTP/2 sur les NGINX non corrigés. 🇫🇷 ANSSI / CERT-FR Alerte CERTFR-2026-ALE-016 (18 nov.) : vulnérabilité « java4shell » dans Oracle Java SE — exécution arbitraire à distance sous certaines conditions (processeurs x86-64 supportant AVX-512 VBMI) ; Op… ]]>
+</description>
+</item>
+<item>
+<title>
+<![CDATA[ Briefing cybersécurité — semaine du 9 au 16 novembre 2026 : la vague de correctifs urgents ]]>
+</title>
+<link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
+<guid>cyber-briefing-2026-11-16</guid>
+<pubDate>Mon, 16 Nov 2026 08:00:00 +0100</pubDate>
+<description>
+<![CDATA[ 🛡️ Thème de la semaine : une vague de correctifs urgents à appliquer sans tarder La semaine a été marquée par une série de vulnérabilités activement exploitées : faille Chrome signalée par le CERT-FR, failles critiques PHP (« PHP2Shell ») à l'origine de compromissions de pare-feu, et un Patch Tuesday Microsoft d'une ampleur inédite avec près de 1 100 failles corrigées. Le message de la semaine : mettre à jour sans attendre les navigateurs, serveurs web et environnements PHP. 🇫🇷 ANSSI / CERT-FR et institutions CERT-FR — Chrome : avis du 10 novembre sur des vulnérabilités de Google Chrome activement exploitées , dont CVE-2026-125350 (use-after-free dans le composant XML, CVSS 8.8) ; mise à jour urgente vers Chrome 157.0.8103.50/51 (article : Armees.com ). CERT-FR — Mattermost Server : avis CERTFR-2026-AVI-1479 du 6 novembre sur plusieurs vulnérabilités ; versions 11.x et 12.x à corriger… ]]>
+</description>
+</item>
+<item>
+<title>
+<![CDATA[ Briefing cybersécurité — semaine du 5 au 12 novembre 2026 : l'Iran accusé du sabotage des chaînes du froid ]]>
+</title>
+<link>https://github.com/SEEB-IT/cyber-briefing-rss</link>
+<guid>cyber-briefing-2026-11-12</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0100</pubDate>
+<description>
+<![CDATA[ 🇮🇷 Thème de la semaine : la France attribue à l'Iran le sabotage des chaînes du froid La France a officiellement attribué à l'unité cyber Shahid Kaveh (Gardiens de la révolution iraniens) la cyberattaque qui a fait monter en température les réfrigérateurs d'environ 700 supermarchés français dans la nuit du 11 au 12 octobre : pertes massives de marchandises et au moins 15 départs de feu. Mandats d'arrêts internationaux requis, ambassadeur d'Iran convoqué ; l'ANSSI a aussi attribué à un autre groupe iranien (Shahid Shoostari) des attaques passées visant Charlie Hebdo et les JO 2024. Téhéran rejette ces accusations ; l'UE se dit prête à une réponse « rapide et unie ». 🇫🇷 ANSSI / CERT-FR et institutions EFS : enquête judiciaire ouverte (OFAC, DGSI) après la cyberattaque contre un prestataire frigorifique de l'Établissement français du sang, sans impact sanitaire ; audits coordonnés avec … ]]>
+</description>
+</item>
+</channel>
 </rss>
