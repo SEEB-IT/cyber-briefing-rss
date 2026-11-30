@@ -3,10 +3,26 @@
   <channel>
     <title>Briefing cybersécurité — France &amp; monde</title>
     <link>https://groupeseeb.sharepoint.com/it/SitePages/CollabHome.aspx</link>
-    <description>Briefing hebdomadaire de l'actualité cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes attaques internationales.</description>
+    <description>Veille quotidienne de l'actualité cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes attaques internationales.</description>
     <language>fr</language>
-        <lastBuildDate>Mon, 30 Nov 2026 09:00:00 GMT</lastBuildDate>
-    <item>
+        <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
+        <item>
+      <title>CHU de Bordeaux : environ 30 Go de données consultées et exfiltrées lors d'une cyberattaque</title>
+      <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
+      <guid isPermaLink="false">cyber-article-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
+      <description><![CDATA[
+<h1>CHU de Bordeaux : environ 30 Go de données consultées et exfiltrées</h1>
+<p>Le CHU de Bordeaux a annoncé dimanche 29 novembre avoir été victime d'une cyberattaque : une « intrusion d'un acteur malveillant » dans son système d'information a été constatée le <b>23 novembre</b>.</p>
+<p>Cette attaque a entraîné « la consultation et l'exfiltration d'environ <b>30 Go de données</b> » : 28 Go de documents administratifs, contractuels et juridiques, et environ <b>2 Go</b> issus du dossier patient informatisé (DPI).</p>
+<p>Un groupe cybercriminel prétend détenir des dossiers médicaux, des résultats d'analyses, des documents d'imagerie médicale et des données financières, selon une publication analysée par FrenchBreaches.</p>
+<p>Une cellule de crise a été activée dès la détection, certaines connexions avec des partenaires extérieurs ont été suspendues, et l'ANSSI comme la CNIL ont été informées. Une plainte a été déposée.</p>
+<p>Les analyses se poursuivent avec des experts extérieurs pour déterminer précisément les données concernées et informer les patients ; l'établissement affirme poursuivre un programme de renforcement de la sécurité de son système d'information.</p>
+<p>Cette attaque survient alors que le CHU de la Guadeloupe fonctionne toujours en mode dégradé après sa propre cyberattaque du 21 novembre. Les personnes concernées peuvent se faire accompagner gratuitement sur cybermalveillance.gouv.fr.</p>
+<p>Sources : <a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html">franceinfo</a> · <a href="https://www.ici.fr/nouvelle-aquitaine/gironde-33/bordeaux/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-administratives-et-medicales-derobees-5596046">ICI</a> · <a href="https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/l-intrusion-d-un-acteur-malveillant-dans-son-systeme-d-information-ce-que-l-on-sait-de-la-cyberattaque-qui-touche-le-chu-de-bordeaux-3458129.html">France 3 Nouvelle-Aquitaine</a> · <a href="https://incyber.org/article/chu-bordeaux-confirme-vol-30-go-donnees/">InCyber</a> · <a href="https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-au-chu-de-la-guadeloupe-une-semaine-apres-les-soignants-travaillent-toujours-en-mode-degrade-1762871.html">La 1ère</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a></p>
+]]>    </description>
+    </item>
+<item>
       <title>Briefing cybersécurité — semaine du 24 novembre au 1er décembre 2026 : « niveau de menace sans précédent », l'ANSSI sonne l'alerte</title>
       <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
       <guid isPermaLink="false">cyber-briefing-2026-12-01</guid>
