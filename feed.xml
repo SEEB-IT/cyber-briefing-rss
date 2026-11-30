@@ -4,7 +4,7 @@
 <title>Veille cybersécurité — France &amp; monde</title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <description>Veille quotidienne de l'actualité de la cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes cyberattaques internationales.</description>
-<lastBuildDate>Mon, 30 Nov 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 16:30:00 GMT</lastBuildDate>
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>cyber-briefing-rss</generator>
 <language>fr</language>
@@ -30,58 +30,63 @@
 </item>
 <item>
 <title>
-<![CDATA[ Briefing cybersécurité — semaine du 24 novembre au 1er décembre 2026 : « niveau de menace sans précédent », l'ANSSI sonne l'alerte ]]>
+<![CDATA[ Cyberattaques : la France prévenue d'une menace « sans précédent », et une agence de presse touchée ]]>
 </title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <guid>cyber-briefing-2026-12-01</guid>
 <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
 <description>
-<![CDATA[ 🛡️ Thème de la semaine : l'alerte de l'ANSSI — un niveau de menace « sans précédent » Le directeur général de l'ANSSI, Vincent Strubel, a averti le 26 novembre d'un « niveau de menace sans précédent, qui va encore augmenter », appelant chacun à identifier ses dépendances numériques et à prévoir des solutions de secours. La semaine a aussi vu l' AFP isoler sa plateforme de contenus après une intrusion, la cyberattaque confirmée du DWP britannique (retraites et prestations), et la vigilance renforcée de Cybermalveillance.gouv.fr pour le Black Friday et le Cyber Monday. 🇫🇷 ANSSI / CERT-FR Recommandations CERTFR-2026-DUR-001 (25 nov.) : sécurisation des liaisons inter-sites — un réseau « privé » (notamment MPLS) ne garantit pas le chiffrement des communications sur le réseau de l'opérateur ; l'ANSSI recommande de chiffrer les flux sensibles et de clarifier contractuellement l'administrati… ]]>
+<![CDATA[ Le patron de l'ANSSI, l'agence nationale française de la cybersécurité, a prévenu le 26 novembre que la menace d'attaques informatiques est « sans précédent » et qu'elle va encore augmenter. Il invite chaque organisation, et même chacun, à repérer les outils numériques dont il dépend et à prévoir un « plan B » pour continuer à travailler si l'informatique tombe en panne. Dans la même semaine, l'agence de presse AFP a découvert une intrusion dans sa plateforme de contenus et l'a isolée par précaution. Au Royaume-Uni, le ministère qui verse les retraites et les aides sociales a confirmé avoir été visé par une attaque, tout en assurant que les paiements continuaient normalement. Enfin, pour le Black Friday et le Cyber Monday, le site public cybermalveillance.gouv.fr rappelle les gestes simples : vérifier que le site d'achat est le vrai, ne jamais payer par virement à un inconnu, et signaler tout problème. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-26.jpg" /> ]]>
 </description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-26.jpg" length="0" type="image/jpg"/>
 </item>
 <item>
 <title>
-<![CDATA[ Briefing cybersécurité — semaine du 23 au 30 novembre 2026 : le CHU de Guadeloupe et la DGAC frappés, faille VMware vCenter corrigée d'urgence ]]>
+<![CDATA[ Hôpital et services publics : des piratages informatiques perturbent des services essentiels ]]>
 </title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <guid>cyber-briefing-2026-11-30</guid>
 <pubDate>Wed, 25 Nov 2026 08:00:00 +0100</pubDate>
 <description>
-<![CDATA[ 🛡️ Thème de la semaine : les services publics essentiels sous pression En France, le CHU de Guadeloupe a été touché le 21 novembre par une cyberattaque de grande ampleur (plan blanc déclenché, retour à la normale estimé « à plusieurs jours ou plusieurs semaines »), et la DGAC a révélé le 24 novembre une intrusion sur le portail de paiement de la DSAC. À l'international, une faille critique de VMware vCenter corrigée le 19 novembre était déjà exploitée depuis septembre, et les agences de renseignement américaines (CIA, NGA, ODNI) ont subi une intrusion dans un système d'analyse non classifié, imputée à un outil d'IA détourné. 🇫🇷 ANSSI / CERT-FR Avis CERTFR-2026-AVI-1598 (20 nov.) : multiples vulnérabilités dans les produits VMware, dont CVE-2026-123890 dans vCenter Server — contournement d'authentification, score CVSS 9,8 , pouvant donner une session administrateur ; corrigée par Broad… ]]>
+<![CDATA[ Un hôpital de Guadeloupe a été touché le 21 novembre par une cyberattaque d'ampleur : le personnel continue de soigner, mais au ralenti, sans les outils informatiques habituels, et le retour à la normale peut prendre des semaines. En métropole, l'aviation civile a révélé qu'un intrus s'était introduit dans un portail de paiements en ligne. À l'international, une faille très grave dans un logiciel d'administration très utilisé (VMware vCenter) servait déjà à des pirates depuis septembre, alors qu'un correctif existait : les organisations qui ne l'avaient pas installé se sont retrouvées exposées. La leçon pour tous : installer rapidement les mises à jour de sécurité, prévoir un mode « dégradé » pour continuer à fonctionner, et ne jamais laisser un accès à distance sans surveillance. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-25.jpg" /> ]]>
 </description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-25.jpg" length="0" type="image/jpg"/>
 </item>
 <item>
 <title>
-<![CDATA[ Briefing cybersécurité — semaine du 16 au 23 novembre 2026 : Java4Shell et NGINX, deux alertes critiques à corriger sans tarder ]]>
+<![CDATA[ Deux failles graves dans des logiciels très répandus : mettre à jour devient urgent ]]>
 </title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <guid>cyber-briefing-2026-11-23</guid>
 <pubDate>Mon, 23 Nov 2026 08:00:00 +0100</pubDate>
 <description>
-<![CDATA[ 🛡️ Thème de la semaine : deux alertes CERT-FR critiques — Java4Shell et F5 NGINX Le 18 novembre, le CERT-FR a publié deux alertes majeures : la vulnérabilité « java4shell » (CVE-2026-114938) dans le décodeur Base64 d'OpenJDK/Oracle Java SE, corrigée le 17 novembre, qui peut permettre une exécution de code à distance sous certaines conditions, et deux failles critiques de F5 NGINX (CVE-2026-123633 et CVE-2026-123007) , exploitables sans authentification via HTTP/2, avec une preuve de concept publique. Le message de la semaine : inventorier les systèmes exposés et appliquer les correctifs en priorité absolue , en désactivant provisoirement HTTP/2 sur les NGINX non corrigés. 🇫🇷 ANSSI / CERT-FR Alerte CERTFR-2026-ALE-016 (18 nov.) : vulnérabilité « java4shell » dans Oracle Java SE — exécution arbitraire à distance sous certaines conditions (processeurs x86-64 supportant AVX-512 VBMI) ; Op… ]]>
+<![CDATA[ Le CERT-FR, le centre d'alerte officiel français, a publié le 18 novembre deux alertes sérieuses. La première, surnommée « java4shell », touche Java, un composant présent dans d'innombrables applications : un pirate peut, dans certains cas, prendre le contrôle à distance de la machine. La seconde concerne NGINX, un logiciel qui fait tourner une immense partie des sites web : deux failles peuvent être exploitées sans même avoir besoin d'un mot de passe, et des exemples d'attaque circulent déjà publiquement. Les éditeurs ont publié des correctifs : chaque entreprise qui utilise Java ou NGINX doit les installer en priorité et vérifier la liste de ses logiciels exposés sur Internet. Pour le grand public, la règle reste la même : accepter les mises à jour dès qu'elles sont proposées, sur l'ordinateur comme sur le téléphone. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-23.jpg" /> ]]>
 </description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-23.jpg" length="0" type="image/jpg"/>
 </item>
 <item>
 <title>
-<![CDATA[ Briefing cybersécurité — semaine du 9 au 16 novembre 2026 : la vague de correctifs urgents ]]>
+<![CDATA[ Vague de mises à jour de sécurité : Chrome, Windows et PHP concernés ]]>
 </title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <guid>cyber-briefing-2026-11-16</guid>
 <pubDate>Mon, 16 Nov 2026 08:00:00 +0100</pubDate>
 <description>
-<![CDATA[ 🛡️ Thème de la semaine : une vague de correctifs urgents à appliquer sans tarder La semaine a été marquée par une série de vulnérabilités activement exploitées : faille Chrome signalée par le CERT-FR, failles critiques PHP (« PHP2Shell ») à l'origine de compromissions de pare-feu, et un Patch Tuesday Microsoft d'une ampleur inédite avec près de 1 100 failles corrigées. Le message de la semaine : mettre à jour sans attendre les navigateurs, serveurs web et environnements PHP. 🇫🇷 ANSSI / CERT-FR et institutions CERT-FR — Chrome : avis du 10 novembre sur des vulnérabilités de Google Chrome activement exploitées , dont CVE-2026-125350 (use-after-free dans le composant XML, CVSS 8.8) ; mise à jour urgente vers Chrome 157.0.8103.50/51 (article : Armees.com ). CERT-FR — Mattermost Server : avis CERTFR-2026-AVI-1479 du 6 novembre sur plusieurs vulnérabilités ; versions 11.x et 12.x à corriger… ]]>
+<![CDATA[ Une salve exceptionnelle de failles de sécurité a été corrigée cette semaine. Le navigateur Chrome, touché par des failles déjà utilisées par des attaquants, doit impérativement être mis à jour. Microsoft a corrigé près de 1 100 failles dans sa mise à jour mensuelle, un record. Enfin, des failles critiques dans PHP, le langage qui fait tourner une grande partie des sites web, ont déjà servi à prendre le contrôle d'équipements d'entreprises. Concrètement, si une mise à jour se propose à vous, ne la reportez pas : c'est le geste le plus simple et le plus efficace pour se protéger. Les entreprises, elles, doivent aussi vérifier que leurs serveurs et leurs logiciels internes sont à jour. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-16.jpg" /> ]]>
 </description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-16.jpg" length="0" type="image/jpg"/>
 </item>
 <item>
 <title>
-<![CDATA[ Briefing cybersécurité — semaine du 5 au 12 novembre 2026 : l'Iran accusé du sabotage des chaînes du froid ]]>
+<![CDATA[ La France accuse l'Iran d'avoir saboté les frigos de centaines de supermarchés ]]>
 </title>
 <link>https://github.com/SEEB-IT/cyber-briefing-rss</link>
 <guid>cyber-briefing-2026-11-12</guid>
 <pubDate>Thu, 12 Nov 2026 08:00:00 +0100</pubDate>
 <description>
-<![CDATA[ 🇮🇷 Thème de la semaine : la France attribue à l'Iran le sabotage des chaînes du froid La France a officiellement attribué à l'unité cyber Shahid Kaveh (Gardiens de la révolution iraniens) la cyberattaque qui a fait monter en température les réfrigérateurs d'environ 700 supermarchés français dans la nuit du 11 au 12 octobre : pertes massives de marchandises et au moins 15 départs de feu. Mandats d'arrêts internationaux requis, ambassadeur d'Iran convoqué ; l'ANSSI a aussi attribué à un autre groupe iranien (Shahid Shoostari) des attaques passées visant Charlie Hebdo et les JO 2024. Téhéran rejette ces accusations ; l'UE se dit prête à une réponse « rapide et unie ». 🇫🇷 ANSSI / CERT-FR et institutions EFS : enquête judiciaire ouverte (OFAC, DGSI) après la cyberattaque contre un prestataire frigorifique de l'Établissement français du sang, sans impact sanitaire ; audits coordonnés avec … ]]>
+<![CDATA[ La France a accusé officiellement une unité informatique iranienne d'être à l'origine d'une attaque inédite : dans la nuit du 11 au 12 octobre, la température des réfrigérateurs d'environ 700 supermarchés français a été manipulée à distance, détruisant des quantités massives de marchandises et provoquant au moins 15 départs de feu. C'est la première fois qu'un tel sabotage physique à grande échelle est attribué publiquement à un État. La France a demandé des mandats d'arrêt internationaux ; l'Iran rejette ces accusations. Cette affaire montre que les objets connectés, même un simple frigo, doivent être protégés comme des équipements sensibles : mots de passe changés dès l'installation, mises à jour installées, accès Internet restreints au strict nécessaire. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-12.jpg" /> ]]>
 </description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-12.jpg" length="0" type="image/jpg"/>
 </item>
 </channel>
 </rss>
