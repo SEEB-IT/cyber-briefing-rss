@@ -1,354 +1,115 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Briefing cybersécurité</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veille cybersécurité</title>
 <style>
-  :root {
-    --accent: #f52b03;
-    --accent-clair: #ff6a45;
-    --fond-1: #1e282e;
-    --fond-2: #26323a;
-    --fond-3: #32434b;
-    --texte: #f3f5f6;
-    --texte-attenué: #b8c2c7;
-    --verre: rgba(255, 255, 255, 0.055);
-    --verre-bord: rgba(229, 232, 233, 0.14);
-  }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { height: 100%; overflow: hidden; }
   body {
-    font-family: "Segoe UI", "Calibri", system-ui, sans-serif;
-    color: var(--texte);
-    display: flex; flex-direction: column;
-    background:
-      radial-gradient(120vw 70vh at 85% -10%, rgba(245, 43, 3, 0.13), transparent 55%),
-      radial-gradient(90vw 60vh at -10% 110%, rgba(71, 91, 100, 0.35), transparent 60%),
-      linear-gradient(160deg, var(--fond-1) 0%, var(--fond-2) 40%, var(--fond-3) 75%, #3a4d56 100%);
+    font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+    background: #26323a;
+    color: #f3f5f6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
   }
-  /* Trame discrète en arrière-plan */
-  body::before {
-    content: ""; position: fixed; inset: 0; pointer-events: none;
-    background-image:
-      linear-gradient(rgba(229, 232, 233, 0.028) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(229, 232, 233, 0.028) 1px, transparent 1px);
-    background-size: 6vh 6vh;
-  }
-
-  /* ---------- Bandeau supérieur ---------- */
   header {
-    position: relative; z-index: 2;
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 1.7vh 3vw 1.4vh 3vw;
-    background: rgba(30, 40, 46, 0.6);
-    backdrop-filter: blur(10px);
-    border-bottom: 0.12vh solid rgba(229, 232, 233, 0.10);
-    flex: 0 0 auto;
+    background: #32434b;
+    border-bottom: 4px solid #f52b03;
+    padding: 22px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
   }
-  header::after {
-    content: ""; position: absolute; left: 0; right: 0; bottom: -0.12vh; height: 0.4vh;
-    background: linear-gradient(90deg,
-      var(--accent) 0%, var(--accent-clair) 28%,
-      rgba(245, 43, 3, 0.25) 65%, transparent 100%);
+  .brand { font-size: 30px; font-weight: 700; letter-spacing: 2px; }
+  .brand .accent { color: #f52b03; }
+  .subtitle { font-size: 16px; color: #b8c2c7; }
+  main {
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 48px;
   }
-  .marque { display: flex; align-items: center; gap: 1.1vw; }
-  .marque-texte { display: flex; flex-direction: column; gap: 0.3vh; }
-  .marque .groupe { font-size: 3vh; font-weight: 800; letter-spacing: 0.14em; line-height: 1; }
-  .marque .groupe .rouge { color: var(--accent-clair); }
-  .marque .service { font-size: 1.55vh; color: var(--texte-attenué); letter-spacing: 0.2em; text-transform: uppercase; }
-  .horodatage { text-align: right; display: flex; flex-direction: column; gap: 0.5vh; align-items: flex-end; }
-  .badge-direct {
-    display: inline-flex; align-items: center; gap: 0.7vh;
-    font-size: 1.5vh; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--accent-clair);
-    background: rgba(245, 43, 3, 0.12); border: 0.15vh solid rgba(245, 43, 3, 0.35);
-    padding: 0.5vh 1vh; border-radius: 10vh;
+  .date {
+    display: inline-block;
+    background: #f52b03;
+    color: #f3f5f6;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 3px;
+    margin-bottom: 18px;
   }
-  .badge-direct .point {
-    width: 1vh; height: 1vh; border-radius: 50%;
-    background: var(--accent);
-    animation: pulsation 2s ease-in-out infinite;
+  h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 24px;
+    max-width: 900px;
   }
-  @keyframes pulsation {
-    0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(245, 43, 3, 0.5); }
-    50%      { opacity: 0.55; box-shadow: 0 0 0 0.7vh rgba(245, 43, 3, 0); }
+  img.theme-image {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 28px;
+    border: 1px solid #32434b;
   }
-  .horodatage .semaine { font-size: 1.7vh; color: var(--texte-attenué); }
-
-  /* ---------- Zone principale ---------- */
-  main { flex: 1 1 auto; position: relative; overflow: hidden; }
-  .slide {
-    position: absolute; inset: 2.4vh 3vw 0 3vw;
-    opacity: 0; transform: translateY(2.2vh) scale(0.985);
-    transition: opacity 0.75s cubic-bezier(.2,.7,.3,1), transform 0.75s cubic-bezier(.2,.7,.3,1);
-    display: flex; flex-direction: column;
-    pointer-events: none;
-  }
-  .slide.actif { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
-
-  .slide h1 {
-    font-size: 4.4vh; line-height: 1.16; font-weight: 800; margin-bottom: 1.1vh;
-    letter-spacing: -0.01em;
-    text-shadow: 0 0.3vh 1vh rgba(0, 0, 0, 0.35);
-  }
-  .slide h1 .rouge { color: var(--accent-clair); }
-  .slide .sous-titre {
-    font-size: 2.05vh; color: var(--texte-attenué); margin-bottom: 2.4vh;
-    display: flex; align-items: center; gap: 1vh;
-  }
-  .slide .sous-titre::before {
-    content: ""; width: 2.6vh; height: 0.3vh; border-radius: 0.3vh;
-    background: linear-gradient(90deg, var(--accent), var(--accent-clair));
-    flex: 0 0 auto;
-  }
-
-  .cartes { display: flex; gap: 1.5vw; flex: 1 1 auto; min-height: 0; }
-  .carte {
-    flex: 1; position: relative;
-    background: var(--verre);
-    border: 0.12vh solid var(--verre-bord);
-    border-radius: 1.4vh; padding: 2.4vh 1.5vw;
-    display: flex; flex-direction: column;
-    backdrop-filter: blur(8px);
-    box-shadow: 0 1vh 3vh rgba(0, 0, 0, 0.25), inset 0 0.12vh 0 rgba(255, 255, 255, 0.07);
-    overflow: hidden;
-  }
-  .carte::before {
-    content: ""; position: absolute; top: 0; left: 1.8vh; right: 1.8vh; height: 0.5vh;
-    background: linear-gradient(90deg, var(--accent), var(--accent-clair));
-    border-radius: 0 0 1vh 1vh;
-  }
-  .carte h2 {
-    font-size: 2.2vh; letter-spacing: 0.09em; text-transform: uppercase;
-    color: var(--accent-clair); font-weight: 700; margin: 0.4vh 0 1.4vh 0;
-    display: flex; align-items: center; gap: 0.9vh;
-  }
-  .carte h2::after {
-    content: ""; flex: 1 1 auto; height: 0.12vh;
-    background: linear-gradient(90deg, rgba(245, 43, 3, 0.45), transparent);
-  }
-  .carte p { font-size: 1.95vh; line-height: 1.48; color: #e8edef; }
-  .carte p + p { margin-top: 1.2vh; }
-  .carte b { color: #ffffff; }
-  .chiffre-cle {
-    margin-top: auto; padding-top: 1.5vh;
-    border-top: 0.12vh solid rgba(229, 232, 233, 0.14);
-    font-size: 1.75vh; color: var(--texte-attenué);
-  }
-  .chiffre-cle .valeur {
-    display: block; font-size: 4.2vh; font-weight: 800; line-height: 1.15; margin-top: 0.2vh;
-    background: linear-gradient(120deg, #ffffff 15%, var(--accent-clair) 65%, var(--accent) 100%);
-    -webkit-background-clip: text; background-clip: text;
-    -webkit-text-fill-color: transparent; color: var(--accent-clair);
-    letter-spacing: 0.01em;
-  }
-
-  /* Liste "à retenir" */
-  .points { list-style: none; display: flex; flex-direction: column; gap: 1.7vh; }
-  .points li {
-    display: flex; align-items: center; gap: 1.3vw;
-    background: var(--verre);
-    border: 0.12vh solid var(--verre-bord);
-    border-left: 0.7vh solid var(--accent);
-    border-radius: 0 1.1vh 1.1vh 0; padding: 1.9vh 1.5vw;
-    font-size: 2.1vh; line-height: 1.42;
-    backdrop-filter: blur(8px);
-    box-shadow: 0 0.8vh 2.4vh rgba(0, 0, 0, 0.22);
-  }
-  .points .num {
-    width: 5.4vh; height: 5.4vh; flex: 0 0 auto;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 2.6vh; font-weight: 800; color: #fff;
-    background: linear-gradient(145deg, var(--accent), #c31f00);
-    border-radius: 50%;
-    box-shadow: 0 0.5vh 1.6vh rgba(245, 43, 3, 0.35);
-  }
-  .points b { color: #ffffff; }
-
-  /* ---------- Barre inférieure ---------- */
+  .article { font-size: 21px; line-height: 1.65; color: #f3f5f6; max-width: 900px; }
+  .article p { margin-bottom: 20px; }
+  .article b { color: #ff6a45; }
+  .sources { margin-top: 28px; font-size: 15px; color: #b8c2c7; line-height: 1.8; }
+  .sources a { color: #ff6a45; text-decoration: none; }
+  .sources a:hover { text-decoration: underline; }
   footer {
-    position: relative; z-index: 2;
-    flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 2vw;
-    padding: 1.25vh 3vw 1.45vh 3vw; font-size: 1.65vh; color: var(--texte-attenué);
-    background: rgba(30, 40, 46, 0.6);
-    backdrop-filter: blur(10px);
-    border-top: 0.12vh solid rgba(229, 232, 233, 0.10);
+    background: #32434b;
+    border-top: 4px solid #f52b03;
+    padding: 18px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
   }
-  .sources a { color: var(--texte-attenué); text-decoration: none; margin-right: 1.4vw; }
-  .progression { display: flex; gap: 0.7vw; align-items: center; }
-  .pastille {
-    width: 3vh; height: 0.5vh; border-radius: 0.3vh;
-    background: rgba(229, 232, 233, 0.18); transition: background 0.5s, box-shadow 0.5s;
-  }
-  .pastille.actif {
-    background: linear-gradient(90deg, var(--accent), var(--accent-clair));
-    box-shadow: 0 0 1vh rgba(245, 43, 3, 0.55);
-  }
-  .logo-veille { display: inline-block; font-weight: 800; letter-spacing: 0.1em; color: var(--texte); }
-  .logo-veille span { color: var(--accent-clair); }
-
-  /* Image illustrative du thème (slide 1) — masquée proprement si absente */
-  .theme-image {
-    flex: 0 0 33%;
-    max-height: 100%; width: 33%; object-fit: cover;
-    border-radius: 1.4vh;
-    border: 0.12vh solid var(--verre-bord);
-    box-shadow: 0 1.2vh 3.2vh rgba(0, 0, 0, 0.45), inset 0 0 0 0.25vh rgba(255,255,255,0.05);
-    align-self: stretch;
-    filter: saturate(1.05) contrast(1.03);
-  }
+  footer .brand { font-size: 17px; }
+  footer .src { font-size: 13px; color: #b8c2c7; }
 </style>
 </head>
 <body>
-
-<header>
-  <div class="marque">
-    <div class="marque-texte">
-      <div class="groupe">VEILLE <span class="rouge">CYBERSÉCURITÉ</span></div>
-      <div class="service">Briefing hebdomadaire · France & monde</div>
+  <header>
+    <div class="brand">VEILLE <span class="accent">CYBERSÉCURITÉ</span></div>
+    <div class="subtitle">Veille quotidienne · France &amp; monde</div>
+  </header>
+  <main>
+    <span class="date">Lundi 30 novembre 2026 · Article du jour</span>
+    <h1>CHU de Bordeaux : environ 30 Go de données consultées et exfiltrées lors d'une cyberattaque</h1>
+    <img class="theme-image" id="theme-image" src="seeb-image.jpg" alt="Illustration du thème du jour : protection des données de santé" onerror="this.style.display='none'">
+    <div class="article">
+      <p>Le CHU de Bordeaux a annoncé dimanche 29 novembre avoir été victime d'une cyberattaque : une « intrusion d'un acteur malveillant » dans son système d'information a été constatée le <b>23 novembre</b>.</p>
+      <p>Cette attaque a entraîné « la consultation et l'exfiltration d'environ <b>30 Go de données</b> » : 28 Go de documents administratifs, contractuels et juridiques, et environ <b>2 Go</b> issus du dossier patient informatisé (DPI).</p>
+      <p>Un groupe cybercriminel prétend détenir des dossiers médicaux, des résultats d'analyses, des documents d'imagerie médicale et des données financières, selon une publication analysée par FrenchBreaches.</p>
+      <p>Une cellule de crise a été activée dès la détection, certaines connexions avec des partenaires extérieurs ont été suspendues, et l'ANSSI comme la CNIL ont été informées. Une plainte a été déposée.</p>
+      <p>Les analyses se poursuivent avec des experts extérieurs pour déterminer précisément les données concernées et informer les patients ; l'établissement affirme poursuivre un programme de renforcement de la sécurité de son système d'information.</p>
+      <p>Cette attaque survient alors que le CHU de la Guadeloupe fonctionne toujours en mode dégradé après sa propre cyberattaque du 21 novembre. Les personnes concernées peuvent se faire accompagner gratuitement sur cybermalveillance.gouv.fr.</p>
     </div>
-  </div>
-  <div class="horodatage">
-    <div class="badge-direct"><span class="point"></span>Briefing hebdomadaire</div>
-    <div class="semaine" id="semaine">Semaine du 24 novembre au 1er décembre 2026</div>
-  </div>
-</header>
-
-<main>
-  <!-- Slide 1 : thème de la semaine -->
-  <section class="slide actif" data-slide>
-    <h1>🛡️ Niveau de menace <span class="rouge">« sans précédent »</span> : l'alerte de l'ANSSI</h1>
-    <div class="sous-titre">Le directeur général de l'ANSSI prévient d'une menace qui « va encore augmenter », l'AFP isolée après une intrusion, et la vigilance renforcée pour les achats en ligne de fin d'année</div>
-    <div class="cartes">
-      <img class="theme-image" id="theme-image" src="seeb-image.jpg" alt="Illustration du thème de la semaine"
-           onerror="this.style.display='none'; this.closest('.cartes').style.flex='1 1 auto';" />
-      <div class="carte">
-        <h2>Alerte ANSSI</h2>
-        <p>Vincent Strubel a estimé le <b>26 novembre</b> que le niveau de menace est « <b>sans précédent, qui va encore augmenter</b> » : « on se prépare potentiellement à des chocs », chacun doit identifier ses dépendances numériques et prévoir un <b>plan B</b>.</p>
-        <p>Truquer la présidentielle 2027 par cyberattaque est « impossible » ; le risque observé est la <b>déstabilisation</b> du processus démocratique.</p>
-        <div class="chiffre-cle">Alerte publique de l'ANSSI<span class="valeur">26 nov.</span></div>
-      </div>
-      <div class="carte">
-        <h2>AFP touchée</h2>
-        <p>Cyberattaque dans la nuit du <b>25 au 26 novembre</b> : l'intrusion visant la plateforme de contenus <b>AFP Forum</b> a été détectée vers <b>1 h 30</b>, puis isolée par précaution.</p>
-        <p>Des solutions de repli sont proposées aux abonnés ; les analyses se poursuivent avec des experts extérieurs, sans élément à ce stade sur les auteurs.</p>
-        <div class="chiffre-cle">Heure de détection de l'intrusion<span class="valeur">1 h 30</span></div>
-      </div>
-      <div class="carte">
-        <h2>Black Friday piégé</h2>
-        <p>Pour le <b>Black Friday</b> et le <b>Cyber Monday</b>, Cybermalveillance.gouv.fr et le ministère de l'Intérieur rappellent les pièges : fausses promotions, copies de sites officiels, boutiques éphémères, SMS frauduleux.</p>
-        <p>Selon Check Point, près d'<b>un domaine promotionnel sur cinq</b> enregistrés avant le Black Friday est jugé risqué ; signaler les SMS suspects au <b>33700</b>.</p>
-        <div class="chiffre-cle">Domaines promotionnels jugés risqués<span class="valeur">≈ 1 / 5</span></div>
-      </div>
+    <div class="sources">
+      Sources : <a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html">franceinfo</a> ·
+      <a href="https://www.ici.fr/nouvelle-aquitaine/gironde-33/bordeaux/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-administratives-et-medicales-derobees-5596046">ICI</a> ·
+      <a href="https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/l-intrusion-d-un-acteur-malveillant-dans-son-systeme-d-information-ce-que-l-on-sait-de-la-cyberattaque-qui-touche-le-chu-de-bordeaux-3458129.html">France 3 Nouvelle-Aquitaine</a> ·
+      <a href="https://incyber.org/article/chu-bordeaux-confirme-vol-30-go-donnees/">InCyber</a> ·
+      <a href="https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-au-chu-de-la-guadeloupe-une-semaine-apres-les-soignants-travaillent-toujours-en-mode-degrade-1762871.html">La 1ère</a> ·
+      <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a>
     </div>
-  </section>
-
-  <!-- Slide 2 : France -->
-  <section class="slide" data-slide>
-    <h1>🇫🇷 L'actualité en <span class="rouge">France</span></h1>
-    <div class="sous-titre">ANSSI, CERT-FR et grandes attaques de la semaine</div>
-    <div class="cartes">
-      <div class="carte">
-        <h2>CERT-FR — liaisons inter-sites</h2>
-        <p>Recommandations <b>CERTFR-2026-DUR-001</b> du <b>25 novembre</b> : un réseau « privé » (notamment <b>MPLS</b>) ne garantit pas le chiffrement des communications sur le réseau de l'opérateur.</p>
-        <p>Chiffrer les flux sensibles, clarifier contractuellement qui administre et surveille les équipements — sans renoncer à sa propre supervision.</p>
-        <div class="chiffre-cle">Date des recommandations CERT-FR<span class="valeur">25 nov.</span></div>
-      </div>
-      <div class="carte">
-        <h2>CERT-FR — avis du 25 nov.</h2>
-        <p>Multiples vulnérabilités dans <b>Symfony</b> (CERTFR-2026-AVI-1619) — déni de service à distance, atteinte à la confidentialité, contournement de politique de sécurité — et vulnérabilité dans <b>Laravel</b> (CERTFR-2026-AVI-1617).</p>
-        <p>L'avis sur les produits <b>Palo Alto Networks</b> (CERTFR-2026-AVI-1600) reste d'actualité : appliquer les correctifs des éditeurs sur les composants exposés.</p>
-        <div class="chiffre-cle">Composants web visés par les avis<span class="valeur">Symfony · Laravel</span></div>
-      </div>
-      <div class="carte">
-        <h2>Quimper &amp; Decathlon</h2>
-        <p>La <b>ville et l'agglomération de Quimper</b> ont annoncé le <b>23 novembre</b> une cyberattaque touchant leurs systèmes internes ; experts mobilisés, ANSSI alertée, pas d'information à ce stade sur un vol de données.</p>
-        <p>Chez <b>Decathlon</b>, plus de <b>163 000 fiches clients</b> ont fuité à la suite d'un accès malveillant chez un <b>prestataire externe</b> le 22 novembre.</p>
-        <div class="chiffre-cle">Fiches clients Decathlon exposées<span class="valeur">163 000</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Slide 3 : International -->
-  <section class="slide" data-slide>
-    <h1>🌍 À l'<span class="rouge">international</span></h1>
-    <div class="sous-titre">Royaume-Uni, renseignement américain et rançongiciels</div>
-    <div class="cartes">
-      <div class="carte">
-        <h2>Royaume-Uni — DWP</h2>
-        <p>Le <b>Department for Work and Pensions</b>, plus grand département budgétaire britannique, a confirmé le <b>28 novembre</b> une <b>cyberattaque délibérée</b> ; des services de retraites et de prestations ont été mis hors ligne par précaution.</p>
-        <p>Aucun retard de paiement signalé ; enquête avec le <b>NCSC</b>, et appel à la vigilance contre les arnaques exploitant l'incident.</p>
-        <div class="chiffre-cle">Bénéficiaires du Universal Credit concernés<span class="valeur">8,4 M</span></div>
-      </div>
-      <div class="carte">
-        <h2>OSINT américain visé</h2>
-        <p>Une intrusion dans un système d'analyse de <b>renseignement open source</b> utilisé par la <b>CIA</b> et l'<b>ODNI</b> a exposé des informations <b>non classifiées</b> ; le classifié n'a pas été compromis et les capacités critiques n'ont pas été perturbées.</p>
-        <p>L'incident s'inscrit dans une série d'intrusions fédérales (USDA, FBI) et de pannes majeures qui alimentent le débat sur la résilience numérique.</p>
-        <div class="chiffre-cle">Agences de renseignement concernées<span class="valeur">CIA · ODNI</span></div>
-      </div>
-      <div class="carte">
-        <h2>Rançongiciels &amp; codes sources</h2>
-        <p><b>SAP</b> confirme une cyberattaque avec des jetons d'employés volés et du <b>code source</b> reportedly compromis ; le groupe <b>Gentlemen</b> affirme détenir des documents internes de <b>NVIDIA</b> et les met aux enchères.</p>
-        <p>Tendance de fond : <b>4 544 attaques</b> de rançongiciel au premier semestre 2026, en hausse de <b>25 %</b> sur un an.</p>
-        <div class="chiffre-cle">Hausse des attaques rançongiciel (S1 2026)<span class="valeur">+25 %</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Slide 4 : à retenir -->
-  <section class="slide" data-slide>
-    <h1>🔑 <span class="rouge">À retenir</span> cette semaine</h1>
-    <div class="sous-titre">Les quatre messages clés de la semaine</div>
-    <ul class="points">
-      <li><span class="num">1</span><div><b>Prendre l'alerte de l'ANSSI au sérieux</b> — menace « sans précédent » en hausse : renforcer l'authentification multifacteur, les correctifs et les plans de continuité, et prévoir un « plan B » pour ses dépendances numériques.</div></li>
-      <li><span class="num">2</span><div><b>Vérifier ses liaisons inter-sites</b> — « privé » ne veut pas dire « chiffré » : appliquer les recommandations CERTFR-2026-DUR-001 et clarifier avec les opérateurs l'administration et la surveillance des équipements.</div></li>
-      <li><span class="num">3</span><div><b>La compromission vient souvent des tiers</b> — Quimper, Decathlon (prestataire), SAP : cartographier les fournisseurs, surveiller leurs accès et se préparer à réagir ; plus de 18 000 organisations visées par la conformité NIS 2 d'ici fin 2028.</div></li>
-      <li><span class="num">4</span><div><b>Vigilance achats de fin d'année</b> — faux sites, fausses promotions et faux SMS entre Black Friday et Cyber Monday : saisir soi-même l'adresse des sites, vérifier l'expéditeur et signaler au 33700.</div></li>
-    </ul>
-  </section>
-</main>
-
-<footer>
-  <div class="sources">
-    Sources : <a href="https://cyber.gouv.fr">ANSSI</a> · <a href="https://cert.ssi.gouv.fr">CERT-FR</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a> · presse spécialisée FR/EN (24 nov.–1er déc. 2026)
-  </div>
-  <div class="progression" id="progression"></div>
-  <div><span class="logo-veille">VEILLE <span>CYBERSÉCURITÉ</span></span></div>
-</footer>
-
-<script>
-  // Horloge
-  function majHorloge() {
-    var s = document.getElementById("semaine");
-    var m = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
-    var d = new Date();
-    s.textContent = "Semaine du 24 novembre au 1er décembre 2026 — " +
-      d.getDate() + " " + m[d.getMonth()] + " " + d.getFullYear() + " · " +
-      d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
-  }
-  majHorloge();
-  setInterval(majHorloge, 30000);
-
-  // Rotation automatique des slides (15 s)
-  var slides = Array.prototype.slice.call(document.querySelectorAll("[data-slide]"));
-  var progression = document.getElementById("progression");
-  slides.forEach(function () {
-    var p = document.createElement("div");
-    p.className = "pastille";
-    progression.appendChild(p);
-  });
-  var pastilles = Array.prototype.slice.call(progression.children);
-  var index = 0;
-  function afficher(i) {
-    slides.forEach(function (s, j) { s.classList.toggle("actif", j === i); });
-    pastilles.forEach(function (p, j) { p.classList.toggle("actif", j === i); });
-  }
-  afficher(0);
-  setInterval(function () {
-    index = (index + 1) % slides.length;
-    afficher(index);
-  }, 15000);
-</script>
+  </main>
+  <footer>
+    <div class="brand">VEILLE <span class="accent">CYBERSÉCURITÉ</span></div>
+    <div class="src">Sources : ANSSI · CERT-FR · cybermalveillance.gouv.fr · AFP · AP</div>
+  </footer>
 </body>
 </html>
