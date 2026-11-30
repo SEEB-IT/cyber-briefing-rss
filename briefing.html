@@ -211,35 +211,35 @@
   </div>
   <div class="horodatage">
     <div class="badge-direct"><span class="point"></span>Briefing hebdomadaire</div>
-    <div class="semaine" id="semaine">Semaine du 16 au 23 novembre 2026</div>
+    <div class="semaine" id="semaine">Semaine du 24 novembre au 1er décembre 2026</div>
   </div>
 </header>
 
 <main>
   <!-- Slide 1 : thème de la semaine -->
   <section class="slide actif" data-slide>
-    <h1>🛡️ Java4Shell &amp; NGINX : <span class="rouge">deux alertes critiques</span> à corriger sans tarder</h1>
-    <div class="sous-titre">Le CERT-FR publie le 18 novembre deux alertes majeures : exécution de code à distance dans Java SE (CVE-2026-114938) et dans NGINX via HTTP/2 (CVE-2026-123633 / CVE-2026-123007)</div>
+    <h1>🛡️ Niveau de menace <span class="rouge">« sans précédent »</span> : l'alerte de l'ANSSI</h1>
+    <div class="sous-titre">Le directeur général de l'ANSSI prévient d'une menace qui « va encore augmenter », l'AFP isolée après une intrusion, et la vigilance renforcée pour les achats en ligne de fin d'année</div>
     <div class="cartes">
       <img class="theme-image" id="theme-image" src="seeb-image.jpg" alt="Illustration du thème de la semaine"
            onerror="this.style.display='none'; this.closest('.cartes').style.flex='1 1 auto';" />
       <div class="carte">
-        <h2>Java4Shell</h2>
-        <p>Le décodeur <b>Base64 d'OpenJDK / Oracle Java SE</b> est vulnérable (CVE-2026-114938) : exécution de code à distance possible sous certaines conditions, corrigée par Oracle et OpenJDK le <b>17 novembre</b>.</p>
-        <p>Java est embarqué dans de nombreux logiciels (Keycloak, Jira, Confluence, Jenkins, Kafka, Solr, Elasticsearch) : <b>vérifier versions et exposition</b> des applications.</p>
-        <div class="chiffre-cle">Date du correctif Oracle / OpenJDK<span class="valeur">17 nov.</span></div>
+        <h2>Alerte ANSSI</h2>
+        <p>Vincent Strubel a estimé le <b>26 novembre</b> que le niveau de menace est « <b>sans précédent, qui va encore augmenter</b> » : « on se prépare potentiellement à des chocs », chacun doit identifier ses dépendances numériques et prévoir un <b>plan B</b>.</p>
+        <p>Truquer la présidentielle 2027 par cyberattaque est « impossible » ; le risque observé est la <b>déstabilisation</b> du processus démocratique.</p>
+        <div class="chiffre-cle">Alerte publique de l'ANSSI<span class="valeur">26 nov.</span></div>
       </div>
       <div class="carte">
-        <h2>F5 NGINX</h2>
-        <p>Deux failles critiques permettent une <b>exécution de code à distance sans authentification</b> lorsque HTTP/2 est activé ; une <b>preuve de concept publique</b> existe pour CVE-2026-123007.</p>
-        <p>Correctifs NGINX Open Source <b>1.30.7 et 1.31.9</b> ; en attendant, <b>désactiver HTTP/2</b> sur les instances exposées (alerte CERTFR-2026-ALE-017).</p>
-        <div class="chiffre-cle">Failles critiques NGINX signalées<span class="valeur">2</span></div>
+        <h2>AFP touchée</h2>
+        <p>Cyberattaque dans la nuit du <b>25 au 26 novembre</b> : l'intrusion visant la plateforme de contenus <b>AFP Forum</b> a été détectée vers <b>1 h 30</b>, puis isolée par précaution.</p>
+        <p>Des solutions de repli sont proposées aux abonnés ; les analyses se poursuivent avec des experts extérieurs, sans élément à ce stade sur les auteurs.</p>
+        <div class="chiffre-cle">Heure de détection de l'intrusion<span class="valeur">1 h 30</span></div>
       </div>
       <div class="carte">
-        <h2>Priorité aux expositions</h2>
-        <p>Le CERT-FR recommande d'<b>inventorier les systèmes exposés</b> — services accessibles depuis Internet, plateformes d'authentification, applications essentielles — puis d'appliquer les correctifs.</p>
-        <p>La CISA impose aux agences fédérales américaines la correction de failles Synology DSM, REDCap et Apache Axis <b>au plus tard le 21 novembre</b>, après exploitation active constatée.</p>
-        <div class="chiffre-cle">Échéance de correction CISA<span class="valeur">21 nov.</span></div>
+        <h2>Black Friday piégé</h2>
+        <p>Pour le <b>Black Friday</b> et le <b>Cyber Monday</b>, Cybermalveillance.gouv.fr et le ministère de l'Intérieur rappellent les pièges : fausses promotions, copies de sites officiels, boutiques éphémères, SMS frauduleux.</p>
+        <p>Selon Check Point, près d'<b>un domaine promotionnel sur cinq</b> enregistrés avant le Black Friday est jugé risqué ; signaler les SMS suspects au <b>33700</b>.</p>
+        <div class="chiffre-cle">Domaines promotionnels jugés risqués<span class="valeur">≈ 1 / 5</span></div>
       </div>
     </div>
   </section>
@@ -250,22 +250,22 @@
     <div class="sous-titre">ANSSI, CERT-FR et grandes attaques de la semaine</div>
     <div class="cartes">
       <div class="carte">
-        <h2>Plan gouvernemental</h2>
-        <p>Le 19 novembre, le Premier ministre a présenté un plan de <b>renforcement de la cybersécurité</b> face à une menace jugée « grave et inédite » : budgets ministériels <b>fléchés vers la cyber</b>, opération Gigawatt pour le secteur énergétique.</p>
-        <p>70 % des objectifs de sécurisation de l'État devraient être atteints <b>fin 2026</b> ; <b>5 %</b> des budgets numériques des ministères seront consacrés à la cybersécurité dès 2027.</p>
-        <div class="chiffre-cle">Objectifs de sécurisation attendus fin 2026<span class="valeur">70 %</span></div>
+        <h2>CERT-FR — liaisons inter-sites</h2>
+        <p>Recommandations <b>CERTFR-2026-DUR-001</b> du <b>25 novembre</b> : un réseau « privé » (notamment <b>MPLS</b>) ne garantit pas le chiffrement des communications sur le réseau de l'opérateur.</p>
+        <p>Chiffrer les flux sensibles, clarifier contractuellement qui administre et surveille les équipements — sans renoncer à sa propre supervision.</p>
+        <div class="chiffre-cle">Date des recommandations CERT-FR<span class="valeur">25 nov.</span></div>
       </div>
       <div class="carte">
-        <h2>Projet de loi adopté</h2>
-        <p>L'Assemblée nationale a adopté le <b>17 novembre</b> le projet de loi « résilience des infrastructures critiques » : <b>près de 20 000 organisations</b> soumises à de nouvelles obligations (NIS 2, DORA).</p>
-        <p>L'ANSSI verra ses <b>pouvoirs de contrôle renforcés</b>, avec la priorité aux équipements connectés dont le piratage aurait des conséquences graves ; conformité visée <b>fin 2028</b>.</p>
-        <div class="chiffre-cle">Organisations concernées<span class="valeur">≈ 20 000</span></div>
+        <h2>CERT-FR — avis du 25 nov.</h2>
+        <p>Multiples vulnérabilités dans <b>Symfony</b> (CERTFR-2026-AVI-1619) — déni de service à distance, atteinte à la confidentialité, contournement de politique de sécurité — et vulnérabilité dans <b>Laravel</b> (CERTFR-2026-AVI-1617).</p>
+        <p>L'avis sur les produits <b>Palo Alto Networks</b> (CERTFR-2026-AVI-1600) reste d'actualité : appliquer les correctifs des éditeurs sur les composants exposés.</p>
+        <div class="chiffre-cle">Composants web visés par les avis<span class="valeur">Symfony · Laravel</span></div>
       </div>
       <div class="carte">
-        <h2>ANSSI — collectivités &amp; OT</h2>
-        <p>Au Sénat (19 nov.), l'ANSSI et Cybermalveillance.gouv.fr ont reconnu les <b>limites de l'aide aux collectivités</b> : <b>97 % des communes</b> n'ont pas de DSI et 28 % des collectivités interrogées ne se sentent pas concernées.</p>
-        <p>L'ANSSI a aussi confirmé que des <b>petites centrales hydroélectriques</b> françaises figuraient parmi les cibles de la campagne contre les équipements industriels de froid.</p>
-        <div class="chiffre-cle">Communes sans directeur des systèmes d'information<span class="valeur">97 %</span></div>
+        <h2>Quimper &amp; Decathlon</h2>
+        <p>La <b>ville et l'agglomération de Quimper</b> ont annoncé le <b>23 novembre</b> une cyberattaque touchant leurs systèmes internes ; experts mobilisés, ANSSI alertée, pas d'information à ce stade sur un vol de données.</p>
+        <p>Chez <b>Decathlon</b>, plus de <b>163 000 fiches clients</b> ont fuité à la suite d'un accès malveillant chez un <b>prestataire externe</b> le 22 novembre.</p>
+        <div class="chiffre-cle">Fiches clients Decathlon exposées<span class="valeur">163 000</span></div>
       </div>
     </div>
   </section>
@@ -273,25 +273,25 @@
   <!-- Slide 3 : International -->
   <section class="slide" data-slide>
     <h1>🌍 À l'<span class="rouge">international</span></h1>
-    <div class="sous-titre">Chaîne d'approvisionnement, IA offensive et intrusions aux États-Unis</div>
+    <div class="sous-titre">Royaume-Uni, renseignement américain et rançongiciels</div>
     <div class="cartes">
       <div class="carte">
-        <h2>Supply chain Optimizely</h2>
-        <p>Une faille d'Optimizely Experimentation a permis d'injecter du <b>JavaScript malveillant</b> (skimmers de cartes bancaires) sur des sites de grandes organisations, dont <b>CNN, BBC et Zoom</b> ; la campagne vise plusieurs fournisseurs de scripts tiers depuis septembre.</p>
-        <p>Environ <b>178 sites</b> touchés, dont une trentaine d'acteurs bancaires ou financiers.</p>
-        <div class="chiffre-cle">Sites touchés par la campagne<span class="valeur">178</span></div>
+        <h2>Royaume-Uni — DWP</h2>
+        <p>Le <b>Department for Work and Pensions</b>, plus grand département budgétaire britannique, a confirmé le <b>28 novembre</b> une <b>cyberattaque délibérée</b> ; des services de retraites et de prestations ont été mis hors ligne par précaution.</p>
+        <p>Aucun retard de paiement signalé ; enquête avec le <b>NCSC</b>, et appel à la vigilance contre les arnaques exploitant l'incident.</p>
+        <div class="chiffre-cle">Bénéficiaires du Universal Credit concernés<span class="valeur">8,4 M</span></div>
       </div>
       <div class="carte">
-        <h2>Attaques assistées par IA</h2>
-        <p>La <b>Commission européenne</b> a révélé avoir été visée fin octobre par une « <b>cybercampagne générée par l'IA</b> » (usage abusif d'un outil d'IA), détectée le 22 octobre, sans violation de données attestée à ce stade.</p>
-        <p>L'ANSSI qualifie l'IA de « <b>multiplicateur de force</b> » pour des attaques de plus en plus automatisées (phishing ciblé, pentests automatisés).</p>
-        <div class="chiffre-cle">Détection de la campagne contre la Commission<span class="valeur">22 oct.</span></div>
+        <h2>OSINT américain visé</h2>
+        <p>Une intrusion dans un système d'analyse de <b>renseignement open source</b> utilisé par la <b>CIA</b> et l'<b>ODNI</b> a exposé des informations <b>non classifiées</b> ; le classifié n'a pas été compromis et les capacités critiques n'ont pas été perturbées.</p>
+        <p>L'incident s'inscrit dans une série d'intrusions fédérales (USDA, FBI) et de pannes majeures qui alimentent le débat sur la résilience numérique.</p>
+        <div class="chiffre-cle">Agences de renseignement concernées<span class="valeur">CIA · ODNI</span></div>
       </div>
       <div class="carte">
-        <h2>États-Unis</h2>
-        <p>Intrusions apparentes signalées au <b>ministère de l'Agriculture</b> (système de paiements aux agriculteurs) et au <b>FBI</b> (base nationale NCIC, deuxième incident depuis septembre).</p>
-        <p>Après une série de <b>pannes techniques majeures</b> (Microsoft, contrôle aérien, NSA) sans origine malveillante établie, le directeur national cyber a été limogé ; la CISA ajoute 4 failles activement exploitées à son catalogue KEV.</p>
-        <div class="chiffre-cle">Failles ajoutées au catalogue KEV<span class="valeur">4</span></div>
+        <h2>Rançongiciels &amp; codes sources</h2>
+        <p><b>SAP</b> confirme une cyberattaque avec des jetons d'employés volés et du <b>code source</b> reportedly compromis ; le groupe <b>Gentlemen</b> affirme détenir des documents internes de <b>NVIDIA</b> et les met aux enchères.</p>
+        <p>Tendance de fond : <b>4 544 attaques</b> de rançongiciel au premier semestre 2026, en hausse de <b>25 %</b> sur un an.</p>
+        <div class="chiffre-cle">Hausse des attaques rançongiciel (S1 2026)<span class="valeur">+25 %</span></div>
       </div>
     </div>
   </section>
@@ -301,17 +301,17 @@
     <h1>🔑 <span class="rouge">À retenir</span> cette semaine</h1>
     <div class="sous-titre">Les quatre messages clés de la semaine</div>
     <ul class="points">
-      <li><span class="num">1</span><div><b>Patcher Java et NGINX en priorité absolue</b> — alertes CERT-FR du 18 novembre (java4shell, NGINX/HTTP/2 avec preuve de concept publique) : inventorier, corriger, et désactiver HTTP/2 en attendant.</div></li>
-      <li><span class="num">2</span><div><b>Le cadre durcit</b> — plan gouvernemental du 19 novembre et projet de loi adopté : près de 20 000 organisations soumises à de nouvelles obligations, budgets cyber fléchés, contrôles ANSSI renforcés.</div></li>
-      <li><span class="num">3</span><div><b>Sécuriser la chaîne d'approvisionnement</b> — 178 sites touchés via Optimizely : maîtriser les scripts tiers intégrés aux sites web et surveiller les modifications inattendues.</div></li>
-      <li><span class="num">4</span><div><b>L'IA amplifie la menace</b> — « multiplicateur de force » selon l'ANSSI, campagne assistée par IA contre la Commission européenne : renforcer MFA, détection et formation face aux attaques automatisées.</div></li>
+      <li><span class="num">1</span><div><b>Prendre l'alerte de l'ANSSI au sérieux</b> — menace « sans précédent » en hausse : renforcer l'authentification multifacteur, les correctifs et les plans de continuité, et prévoir un « plan B » pour ses dépendances numériques.</div></li>
+      <li><span class="num">2</span><div><b>Vérifier ses liaisons inter-sites</b> — « privé » ne veut pas dire « chiffré » : appliquer les recommandations CERTFR-2026-DUR-001 et clarifier avec les opérateurs l'administration et la surveillance des équipements.</div></li>
+      <li><span class="num">3</span><div><b>La compromission vient souvent des tiers</b> — Quimper, Decathlon (prestataire), SAP : cartographier les fournisseurs, surveiller leurs accès et se préparer à réagir ; plus de 18 000 organisations visées par la conformité NIS 2 d'ici fin 2028.</div></li>
+      <li><span class="num">4</span><div><b>Vigilance achats de fin d'année</b> — faux sites, fausses promotions et faux SMS entre Black Friday et Cyber Monday : saisir soi-même l'adresse des sites, vérifier l'expéditeur et signaler au 33700.</div></li>
     </ul>
   </section>
 </main>
 
 <footer>
   <div class="sources">
-    Sources : <a href="https://cyber.gouv.fr">ANSSI</a> · <a href="https://cert.ssi.gouv.fr">CERT-FR</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a> · presse spécialisée FR/EN (16–23 nov. 2026)
+    Sources : <a href="https://cyber.gouv.fr">ANSSI</a> · <a href="https://cert.ssi.gouv.fr">CERT-FR</a> · <a href="https://cybermalveillance.gouv.fr">cybermalveillance.gouv.fr</a> · presse spécialisée FR/EN (24 nov.–1er déc. 2026)
   </div>
   <div class="progression" id="progression"></div>
   <div><span class="logo-veille">VEILLE <span>CYBERSÉCURITÉ</span></span></div>
@@ -323,7 +323,7 @@
     var s = document.getElementById("semaine");
     var m = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
     var d = new Date();
-    s.textContent = "Semaine du 16 au 23 novembre 2026 — " +
+    s.textContent = "Semaine du 24 novembre au 1er décembre 2026 — " +
       d.getDate() + " " + m[d.getMonth()] + " " + d.getFullYear() + " · " +
       d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
   }
