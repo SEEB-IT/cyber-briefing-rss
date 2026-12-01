@@ -4,18 +4,30 @@
 <title>Veille cybersécurité — France &amp; monde</title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <description>Veille quotidienne de l'actualité de la cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes cyberattaques internationales.</description>
-<lastBuildDate>Mon, 30 Nov 2026 14:30:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 09:00:00 GMT</lastBuildDate>
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>cyber-briefing-rss</generator>
 <language>fr</language>
 <image>
 <title>Veille cybersécurité — France &amp; monde</title>
-<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-30.jpg</url>
+<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-01.jpg</url>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 </image>
 <copyright>Veille cybersécurité</copyright>
 <category>Cybersécurité</category>
 <atom:link href="https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>
+<![CDATA[ Cyberattaque assistée par l'IA : le Canada sécurise ses réseaux gouvernementaux ]]>
+</title>
+<link>https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37</link>
+<guid>https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37</guid>
+<pubDate>Tue, 01 Dec 2026 02:19:00 GMT</pubDate>
+<description>
+<![CDATA[ Le gouvernement canadien a annoncé le <u>1er décembre 2026</u> avoir détecté des <b>activités non autorisées</b> dans ses réseaux informatiques, apparemment menées à l'aide d'outils d'<b>intelligence artificielle</b>. Des sites et services publics <u>pourraient être temporairement mis hors ligne</u>, par précaution, pendant l'installation de <b>correctifs de sécurité</b>. L'activité a été repérée <u>au cours des dernières semaines</u> : le gouvernement n'a pas identifié les attaquants et n'a pas confirmé de vol de données, mais promet d'avertir rapidement les personnes concernées si leurs informations s'avèrent touchées. Le Centre canadien de la cybersécurité explique que les attaquants utilisent de plus en plus des <i>outils automatisés assistés par l'IA</i> pour enchaîner plus vite les étapes d'une attaque contre de nombreuses cibles à la fois : <i>« l'IA aide les attaquants à trouver et utiliser les failles plus rapidement, laissant moins de temps pour réagir »</i>. D'autres organisations au Canada et ailleurs dans le monde ont détecté des incidents similaires : la <b>Commission européenne</b> a subi une attaque assistée par l'IA détectée le <u>22 octobre</u>, dont la plupart des applications avaient été restaurées au <u>19 novembre</u>, et le <b>Royaume-Uni</b> a vu des services de retraites et de pensions perturbés la semaine dernière. Pour les organisations comme pour le grand public, la leçon est la même : <u>installer rapidement les mises à jour de sécurité</u> dès qu'elles sont proposées. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-01.jpg" /> ]]>
+</description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-01.jpg" length="0" type="image/jpg"/>
+</item>
 <item>
 <title>
 <![CDATA[ CHU de Bordeaux : environ 30 Go de données consultées et exfiltrées lors d'une cyberattaque ]]>
