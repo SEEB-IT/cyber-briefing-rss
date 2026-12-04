@@ -4,18 +4,42 @@
 <title>Veille cybersécurité — France &amp; monde</title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <description>Veille quotidienne de l'actualité de la cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes cyberattaques internationales.</description>
-<lastBuildDate>Wed, 02 Dec 2026 09:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 09:00:00 GMT</lastBuildDate>
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>cyber-briefing-rss</generator>
 <language>fr</language>
 <image>
 <title>Veille cybersécurité — France &amp; monde</title>
-<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-02.jpg</url>
+<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-04.jpg</url>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 </image>
 <copyright>Veille cybersécurité</copyright>
 <category>Cybersécurité</category>
 <atom:link href="https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>
+<![CDATA[ Chiffrement : les États-Unis et huit géants du web appellent à une migration d'urgence face aux progrès de l'IA ]]>
+</title>
+<link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
+<guid>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</guid>
+<pubDate>Wed, 03 Dec 2026 21:00:00 GMT</pubDate>
+<description>
+<![CDATA[ La <b>NSA</b>, l'agence américaine chargée de protéger les communications sensibles, a demandé <u>mercredi 3 décembre 2026</u> aux opérateurs des systèmes de sécurité nationale d'<b>accélérer immédiatement</b> leur passage au <i>chiffrement post-quantique</i>, de nouvelles formules mathématiques conçues pour protéger les données même contre les ordinateurs ultra-puissants de demain. Cette alerte au ton inédit fait suite à des découvertes partagées par des entreprises d'<b>intelligence artificielle</b> : selon la NSA, ces travaux <i>« affectent la sécurité de certaines méthodes de chiffrement actuellement utilisées »</i>, celles qui protègent la banque en ligne, les messageries et la navigation sur Internet. Le fabricant d'IA <b>Anthropic</b> a confirmé que son modèle <b>Claude</b> avait résolu un problème mathématique jusqu'ici insoluble, lié aux calculs qui sécurisent le chiffrement. Dans un communiqué commun, la NSA, la <b>CISA</b> et le bureau cybernétique de la Maison-Blanche ont toutefois voulu rassurer : ces avancées ne constituent <i>« pas une menace immédiate et généralisée »</i>. Le centre de cybersécurité britannique et son homologue allemand ont emboîté le pas, recommandant à leur tour une migration <i>« urgente »</i>. En fin de journée, huit géants du numérique, <b>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle</b>, ont publié une déclaration commune soutenant les recommandations du gouvernement américain et appelant les organisations à adopter les algorithmes standardisés par l'<b>NIST</b> <u>« dès que possible »</u>. Le dirigeant de Cloudflare, <b>Matthew Prince</b>, a prévenu : <i>« ne l'ignorez pas, ne la sous-estimez pas »</i>. La NSA rappelle aussi la technique dite <i>« récolter maintenant, décrypter plus tard »</i> : des données chiffrées volées aujourd'hui pourraient être lues dans quelques années, et une protection installée trop tard ne protège pas les copies déjà dérobées. En France, l'<b>ANSSI</b> recommande pour sa part d'associer les nouvelles formules aux anciennes plutôt que de basculer d'un coup. Pour le grand public, <u>pas de panique : une grande partie des connexions web intègrent déjà ces nouvelles protections, et le bon réflexe reste d'installer les mises à jour dès qu'elles sont proposées</u>. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-04.jpg" /> ]]>
+</description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-04.jpg" length="0" type="image/jpg"/>
+</item>
+<item>
+<title>
+<![CDATA[ Cyberattaque : la BRED Banque Populaire suspend ses services en ligne après un vol de données ]]>
+</title>
+<link>https://www.bfmtv.com/tech/cybersecurite/la-bred-banque-populaire-confirme-avoir-ete-victime-d-une-cyberattaque-des-donnees-compromises_AV-202612020612.html</link>
+<guid>https://www.bfmtv.com/tech/cybersecurite/la-bred-banque-populaire-confirme-avoir-ete-victime-d-une-cyberattaque-des-donnees-compromises_AV-202612020612.html</guid>
+<pubDate>Wed, 02 Dec 2026 15:19:00 GMT</pubDate>
+<description>
+<![CDATA[ La <b>BRED Banque Populaire</b>, une des principales banques françaises, a annoncé <u>mercredi 2 décembre 2026</u> avoir été la cible d'une cyberattaque le <u>1er décembre</u>, qui a entraîné un <b>vol de données</b> concernant selon la banque <b>moins de 3 % de ses clients</b>. Dès la détection, l'établissement du groupe <b>BPCE</b> a activé ses procédures de sécurité et a décidé de <b>suspendre temporairement</b> l'accès à sa banque en ligne et à son application mobile, ainsi que <i>« certaines opérations et transactions »</i>, pour <u>prévenir tout mouvement frauduleux et protéger les avoirs des clients</u>. Cette interruption est donc une décision de la banque, et non l'œuvre des attaquants. À ce stade, ses premières vérifications n'ont révélé <i>« aucun impact financier »</i> ni aucune opération frauduleuse en lien avec l'incident, précise l'établissement, qui a signalé l'affaire à la <b>CNIL</b>, l'autorité française de protection des données personnelles. La banque assure enfin qu'il n'y a <i>« aucune comparaison »</i> à faire avec la cyberattaque ayant visé le <b>Crédit Mutuel Arkéa</b> début novembre, dont le préjudice pourrait dépasser <b>100 millions d'euros</b>. Pour les clients, les bons réflexes sont simples : <u>surveiller ses comptes, se méfier des messages réclamant des codes ou mots de passe, et ne jamais communiquer ses identifiants</u>. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-03.jpg" /> ]]>
+</description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-03.jpg" length="0" type="image/jpg"/>
+</item>
 <item>
 <title>
 <![CDATA[ Piratage de ministères grecs : un « groupe chinois connu » soupçonné ]]>
@@ -24,7 +48,7 @@
 <guid>https://www.arabnews.com/world/chinese-group-likely-behind-greek-ministries-hacking-official-3014717</guid>
 <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
 <description>
-<![CDATA[ Des fichiers des ministères grecs des <b>Affaires étrangères</b> et de la <b>Justice</b> ont été consultés par des pirates informatiques, a révélé <u>mardi 1er décembre 2026</u> Michalis Bletsas, le directeur de l'Autorité nationale de cybersécurité grecque, qui évoque une intrusion de <i>« faible intensité »</i> probablement menée par un <b>groupe chinois connu</b>. L'intrusion, qui a visé notamment la messagerie du ministère des Affaires étrangères, n'a été repérée ni par les employés ni par les responsables de la sécurité des deux ministères : elle a été découverte par une <b>société privée de cybersécurité</b>, qui a trouvé ces fichiers grecs en circulation sur Internet et a alerté les autorités. Le réseau classifié qui porte les documents diplomatiques <b>n'a pas été touché</b>. Le premier ministre <b>Kyriakos Mitsotakis</b> a réuni <u>lundi 30 novembre</u> les responsables du renseignement et de la sécurité pour faire le point sur la cybersécurité de l'État, avant la prise par la Grèce de la présidence tournante de l'<b>Union européenne</b> en <u>juillet 2027</u>. Michalis Bletsas a par ailleurs signalé une hausse d'environ <b>85 %</b> des tentatives d'intrusion contre les systèmes de l'État grec en 2026 par rapport à 2025. Le porte-parole du gouvernement, <b>Pavlos Marinakis</b>, a relativisé l'incident, assurant que la réunion était programmée à l'avance et qu'il n'y avait <i>« rien de préoccupant »</i>. L'affaire rappelle qu'une intrusion peut rester invisible des semaines : <u>vérifier ses comptes, installer les mises à jour et changer ses mots de passe</u> reste le meilleur réflexe. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-02.jpg" /> ]]>
+<![CDATA[ Des fichiers des ministères grecs des <b>Affaires étrangères</b> et de la <b>Justice</b> ont été consultés par des pirates informatiques, a révélé <u>mardi 1er décembre 2026</u> Michalis Bletsas, le directeur de l'Autorité nationale de cybersécurité grecque, qui évoque une intrusion de <i>« faible intensité »</i> probablement menée par un <b>groupe chinois connu</b>. L'intrusion, qui a visé notamment la messagerie du ministère des Affaires étrangères, n'a été repérée ni par les employés ni par les responsables de la sécurité des deux ministères : elle a été découverte par une <b>société privée de cybersécurité</b>, qui a trouvé ces fichiers grecs en circulation sur Internet et a alerté les autorités. Le réseau classifié qui porte les documents diplomatiques <b>n'a pas été touché</b>. Le premier ministre <b>Kyriakos Mitsotakis</b> a réuni <u>lundi 30 novembre</u> les responsables du renseignement et de la sécurité pour faire le point sur la cybersécurité de l'État, avant la prise par la Grèce de la présidence tournante de l'<b>Union européenne</b> en <u>juillet 2027</u>. Michalis Bletsas a par ailleurs signalé une hausse d'environ <b>85 %</b> des tentatives d'intrusion contre les systèmes de l'État grec en 2026 par rapport à 2025. Le porte-parole du gouvernement, <b>Pavlos Marinakis</b>, a relativisé l'incident, assurant que la réunion était programmée à l'avance et qu'il y avait <i>« rien de préoccupant »</i>. L'affaire rappelle qu'une intrusion peut rester invisible des semaines : <u>vérifier ses comptes, installer les mises à jour et changer ses mots de passe</u> reste le meilleur réflexe. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-02.jpg" /> ]]>
 </description>
 <enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-02.jpg" length="0" type="image/jpg"/>
 </item>
