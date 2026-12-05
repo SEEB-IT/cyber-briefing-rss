@@ -4,18 +4,30 @@
 <title>Veille cybersécurité — France &amp; monde</title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <description>Veille quotidienne de l'actualité de la cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes cyberattaques internationales.</description>
-<lastBuildDate>Fri, 04 Dec 2026 09:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 09:00:00 GMT</lastBuildDate>
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>cyber-briefing-rss</generator>
 <language>fr</language>
 <image>
 <title>Veille cybersécurité — France &amp; monde</title>
-<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-04.jpg</url>
+<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-05.jpg</url>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 </image>
 <copyright>Veille cybersécurité</copyright>
 <category>Cybersécurité</category>
 <atom:link href="https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>
+<![CDATA[ CHU de Bordeaux : les données médicales de près de quatre millions de personnes retrouvées sur le dark web ]]>
+</title>
+<link>https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html</link>
+<guid>https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html</guid>
+<pubDate>Fri, 04 Dec 2026 12:53:00 GMT</pubDate>
+<description>
+<![CDATA[ Le <b>CHU de Bordeaux</b> a annoncé <u>vendredi 4 décembre 2026</u> que la cyberattaque dont il a été victime a conduit à la publication sur le <i>dark web</i>, la partie cachée d'Internet, de données personnelles et de santé concernant <b>près de quatre millions de personnes</b>. L'attaque, détectée le <u>23 novembre</u>, s'avère beaucoup plus grave que les premières estimations, qui évoquaient <b>environ 30 gigaoctets</b> de données volées. Selon le journal <b>Sud Ouest</b>, citant la société de cybersécurité <b>Ziwit</b>, plus d'<b>un téraoctet</b> aurait fui, dont <b>612 Go</b> de dossiers patients, <b>210 Go</b> de courriels internes et <b>108 Go</b> de documents juridiques et financiers. Les attaquants revendiquent en particulier près de <b>4 millions de fiches d'identité</b> de patients, plus de <b>71 millions de prescriptions</b> médicales et environ <b>22 millions d'enregistrements</b> de séjours hospitaliers. Ces informations sont précieuses pour les escrocs : elles associent des identités à des diagnostics, des traitements et des historiques d'hospitalisation, de quoi rendre très crédibles des messages frauduleux. <u>Le CHU a déposé plainte</u>, et le parquet de Bordeaux s'est dessaisi au profit d'une section spécialisée du parquet de Paris. L'établissement, implanté sur <b>quatre sites</b> à Bordeaux et à Pessac et premier employeur de Nouvelle-Aquitaine avec plus de <b>15 700 professionnels</b>, prend en charge plus d'<b>un million de patients</b> chaque année. Il appelle ses patients et anciens patients <u>à la plus grande prudence face à tout courriel, appel ou message inhabituel évoquant une prise en charge hospitalière</u>. Il recommande d'utiliser exclusivement les sites et applications officiels de l'<b>Assurance Maladie</b> et des mutuelles, et rappelle qu'il <u>ne faut jamais communiquer ses identifiants ou ses données personnelles à la suite d'un message ou d'un appel dont l'authenticité n'est pas vérifiée</u>. Le rapport final du prestataire chargé d'évaluer l'ampleur exacte de la fuite n'est pas, à ce jour, finalisé. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-05.jpg" /> ]]>
+</description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-05.jpg" length="0" type="image/jpg"/>
+</item>
 <item>
 <title>
 <![CDATA[ Chiffrement : les États-Unis et huit géants du web appellent à une migration d'urgence face aux progrès de l'IA ]]>
@@ -124,18 +136,6 @@
 <![CDATA[ Une salve exceptionnelle de failles de sécurité a été corrigée cette semaine. Le navigateur <b>Chrome</b>, touché par des failles <u>déjà utilisées par des attaquants</u>, doit impérativement être mis à jour. <b>Microsoft</b> a corrigé près de <b>1 100 failles</b> dans sa mise à jour mensuelle, un record. Enfin, des failles critiques dans <b>PHP</b>, le langage qui fait tourner une grande partie des sites web, ont <u>déjà servi</u> à prendre le contrôle d'équipements d'entreprises. Concrètement : <u>si une mise à jour se propose à vous, ne la reportez pas</u> — c'est le geste le plus simple et le plus efficace pour se protéger. Les entreprises, elles, doivent aussi vérifier que leurs serveurs et leurs logiciels internes sont à jour. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-16.jpg" /> ]]>
 </description>
 <enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-16.jpg" length="0" type="image/jpg"/>
-</item>
-<item>
-<title>
-<![CDATA[ La France accuse l'Iran d'avoir saboté les frigos de centaines de supermarchés ]]>
-</title>
-<link>https://github.com/SEEB-IT/cyber-briefing-rss</link>
-<guid>cyber-briefing-2026-11-12</guid>
-<pubDate>Thu, 12 Nov 2026 08:00:00 +0100</pubDate>
-<description>
-<![CDATA[ La France a accusé officiellement une unité informatique <b>iranienne</b> d'être à l'origine d'une attaque inédite : dans la nuit du <u>11 au 12 octobre</u>, la température des réfrigérateurs d'environ <b>700 supermarchés français</b> a été manipulée à distance, détruisant des quantités massives de marchandises et provoquant <b>au moins 15 départs de feu</b>. C'est la première fois qu'un tel <b>sabotage physique à grande échelle</b> est attribué publiquement à un État. La France a demandé des <u>mandats d'arrêt internationaux</u> ; l'Iran rejette ces accusations. La leçon : les objets connectés, <u>même un simple frigo</u>, doivent être protégés comme des équipements sensibles — <b>mots de passe changés</b> dès l'installation, <b>mises à jour installées</b>, accès Internet restreints au strict nécessaire. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-12.jpg" /> ]]>
-</description>
-<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-12.jpg" length="0" type="image/jpg"/>
 </item>
 </channel>
 </rss>
