@@ -4,18 +4,30 @@
 <title>Veille cybersécurité — France &amp; monde</title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <description>Veille quotidienne de l'actualité de la cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes cyberattaques internationales.</description>
-<lastBuildDate>Sun, 06 Dec 2026 06:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 07:00:00 GMT</lastBuildDate>
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>cyber-briefing-rss</generator>
 <language>fr</language>
 <image>
 <title>Veille cybersécurité — France &amp; monde</title>
-<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-06.jpg</url>
+<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-07.jpg</url>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 </image>
 <copyright>Veille cybersécurité</copyright>
 <category>Cybersécurité</category>
 <atom:link href="https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>
+<![CDATA[ Cyberattaque : le géant des batteries LG Energy Solution arrête toutes ses usines dans le monde ]]>
+</title>
+<link>https://news.jkn.co.kr/editions/english/post/1148954</link>
+<guid>https://news.jkn.co.kr/editions/english/post/1148954</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 GMT</pubDate>
+<description>
+<![CDATA[ Le groupe sud-coréen <b>LG Energy Solution</b>, l'un des premiers fabricants de batteries pour voitures électriques au monde, a annoncé <u>lundi 7 décembre 2026</u> dans un dépôt réglementaire avoir détecté une <b>cyberattaque</b> dans la nuit du <u>dimanche 6 décembre</u>. Pour empêcher l'attaque de se propager, l'entreprise a pris une mesure radicale : <b>suspendre la production de l'ensemble de ses usines</b>, en Corée du Sud comme à l'étranger, y compris ses sites d'<b>Ochang</b>, de <b>Wroclaw</b> en Pologne et de <b>Nanjing</b> en Chine. Elle a aussi <i>déconnecté ses réseaux informatiques</i>, un geste de protection qui coupe le lien entre les machines de production et les systèmes internes de l'entreprise. Le redémarrage se fera <i>« site par site »</i>, uniquement après des vérifications de sécurité complètes, et <u>aucune date de reprise n'a été communiquée</u>. Son usine de Nanjing fournit notamment des cellules à la plateforme de production de <b>Tesla</b> à Shanghai, qui n'a pas commenté l'incident. Dans son dépôt à la bourse coréenne, la société indique que <b>7 660 milliards de wons</b> de chiffre d'affaires, soit environ <b>5 milliards d'euros</b> et <b>32,4 %</b> du revenu de l'an dernier, sont concernés par l'arrêt, ce chiffre ne couvrant toutefois que son entité coréenne. Une cellule de crise fonctionnant <b>24 heures sur 24</b> a été activée et l'attaque a été signalée aux autorités compétentes. L'entreprise enquête sur les circonstances exactes et l'étendue des dégâts, et n'a pas précisé si des données personnelles ou des secrets industriels ont été dérobés. Elle affirme vouloir <u>limiter l'impact sur ses clients et ses partenaires</u>. L'incident rappelle qu'une seule intrusion peut immobiliser des usines à l'autre bout du monde et perturber des chaînes d'approvisionnement entières, de l'automobile à l'électronique. Il montre aussi qu'aucune entreprise, même très grande et bien équipée en sécurité, n'est à l'abri : <u>surveiller en permanence ses réseaux, savoir les isoler vite et prévoir un plan de continuité d'activité</u> est devenu indispensable. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-07.jpg" /> ]]>
+</description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-07.jpg" length="0" type="image/jpg"/>
+</item>
 <item>
 <title>
 <![CDATA[ Chiffrement d'Internet face à l'IA : l'ANSSI appelle à accélérer, sans céder à la panique ]]>
@@ -48,7 +60,7 @@
 <guid>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</guid>
 <pubDate>Wed, 03 Dec 2026 21:00:00 GMT</pubDate>
 <description>
-<![CDATA[ La <b>NSA</b>, l'agence américaine chargée de protéger les communications sensibles, a demandé <u>mercredi 3 décembre 2026</u> aux opérateurs des systèmes de sécurité nationale d'<b>accélérer immédiatement</b> leur passage au <i>chiffrement post-quantique</i>, de nouvelles formules mathématiques conçues pour protéger les données même contre les ordinateurs ultra-puissants de demain. Cette alerte au ton inédit fait suite à des découvertes partagées par des entreprises d'<b>intelligence artificielle</b> : selon la NSA, ces travaux <i>« affectent la sécurité de certaines méthodes de chiffrement actuellement utilisées »</i>, celles qui protègent la banque en ligne, les messageries et la navigation sur Internet. Le fabricant d'IA <b>Anthropic</b> a confirmé que son modèle <b>Claude</b> avait résolu un problème mathématique jusqu'ici insoluble, lié aux calculs qui sécurisent le chiffrement. Dans un communiqué commun, la NSA, la <b>CISA</b> et le bureau cybernétique de la Maison-Blanche ont toutefois voulu rassurer : ces avancées ne constituent <i>« pas une menace immédiate et généralisée »</i>. Le centre de cybersécurité britannique et son homologue allemand ont emboîté le pas, recommandant à leur tour une migration <i>« urgente »</i>. En fin de journée, huit géants du numérique, <b>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle</b>, ont publié une déclaration commune soutenant les recommandations du gouvernement américain et appelant les organisations à adopter les algorithmes standardisés par l'<b>NIST</b> <u>« dès que possible »</u>. Le dirigeant de Cloudflare, <b>Matthew Prince</b>, a prévenu : <i>« ne l'ignorez pas, ne la sous-estimez pas »</i>. La NSA rappelle aussi la technique dite <i>« récolter maintenant, décrypter plus tard »</i> : des données chiffrées volées aujourd'hui pourraient être lues dans quelques années, et une protection installée trop tard ne protège pas les copies déjà dérobées. En France, l'<b>ANSSI</b> recommande pour sa part d'associer les nouvelles formules aux anciennes plutôt que de basculer d'un coup. Pour le grand public, <u>pas de panique : une grande partie des connexions web intègrent déjà ces nouvelles protections, et le bon réflexe reste d'installer les mises à jour dès qu'elles sont proposées</u>. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-04.jpg" /> ]]>
+<![CDATA[ La <b>NSA</b>, l'agence américaine chargée de protéger les communications sensibles, a demandé <u>mercredi 3 décembre 2026</u> aux opérateurs des systèmes de sécurité nationale d'<b>accélérer immédiatement</b> leur passage au <i>chiffrement post-quantique</i>, de nouvelles formules mathématiques conçues pour protéger les données même contre les ordinateurs ultra-puissants de demain. Cette alerte au ton inédit fait suite à des découvertes partagées par des entreprises d'<b>intelligence artificielle</b> : selon la NSA, ces travaux <i>« affectent la sécurité de certaines méthodes de chiffrement actuellement utilisées »</i>, celles qui protègent la banque en ligne, les messageries et la navigation sur Internet. Le fabricant d'IA <b>Anthropic</b> a confirmé que son modèle <b>Claude</b> avait résolu un problème mathématique jusqu'ici insoluble, lié aux calculs qui sécurisent le chiffrement. Dans un communiqué commun, la NSA, la <b>CISA</b> et le bureau cybernétique de la Maison-Blanche ont toutefois voulu rassurer : ces avancées ne constituent <i>« pas une menace immédiate et généralisée »</i>. Le centre de cybersécurité britannique et son homologue allemand ont emboîté le pas, recommandant à leur tour une migration <i>« urgente »</i>. En fin de journée, huit géants du numérique, <b>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle</b>, ont publié une déclaration commune soutenant les recommandations du gouvernement américain et appelant les organisations à adopter les algorithmes standardisés par le <b>NIST</b> <u>« dès que possible »</u>. Le dirigeant de Cloudflare, <b>Matthew Prince</b>, a prévenu : <i>« ne l'ignorez pas, ne la sous-estimez pas »</i>. La NSA rappelle aussi la technique dite <i>« récolter maintenant, décrypter plus tard »</i> : des données chiffrées volées aujourd'hui pourraient être lues dans quelques années, et une protection installée trop tard ne protège pas les copies déjà dérobées. En France, l'<b>ANSSI</b> recommande pour sa part d'associer les nouvelles formules aux anciennes plutôt que de basculer d'un coup. Pour le grand public, <u>pas de panique : une grande partie des connexions web intègrent déjà ces nouvelles protections, et le bon réflexe reste d'installer les mises à jour dès qu'elles sont proposées</u>. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-04.jpg" /> ]]>
 </description>
 <enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-04.jpg" length="0" type="image/jpg"/>
 </item>
@@ -124,18 +136,6 @@
 <![CDATA[ Un <b>hôpital de Guadeloupe</b> a été touché le <u>21 novembre</u> par une cyberattaque d'ampleur : le personnel continue de soigner <i>« au ralenti »</i>, sans les outils informatiques habituels, et le retour à la normale <b>peut prendre plusieurs semaines</b>. En métropole, l'<b>aviation civile</b> a révélé qu'un intrus s'était introduit dans son <b>portail de paiements en ligne</b> : identités, historiques de commandes et fragments de cartes bancaires ont été exposés, et les usagers ont été invités à la vigilance face aux messages frauduleux. La leçon pour tous les organismes essentiels : <u>prévoir un mode dégradé</u> pour continuer à fonctionner, <u>tester ses sauvegardes</u> et <u>ne jamais laisser un accès à distance sans surveillance</u>. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-25.jpg" /> ]]>
 </description>
 <enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-25.jpg" length="0" type="image/jpg"/>
-</item>
-<item>
-<title>
-<![CDATA[ Deux failles graves dans des logiciels très répandus : mettre à jour devient urgent ]]>
-</title>
-<link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
-<guid>cyber-briefing-2026-11-23</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 +0100</pubDate>
-<description>
-<![CDATA[ Le <b>CERT-FR</b>, le centre d'alerte informatique officiel français, a publié le <u>18 novembre</u> deux alertes sérieuses. La première, surnommée <i>« java4shell »</i>, touche <b>Java</b>, un composant présent dans d'innombrables applications : un pirate peut, dans certains cas, <b>prendre le contrôle à distance</b> de la machine. La seconde concerne <b>NGINX</b>, le logiciel qui fait tourner une immense partie des sites web : deux failles exploitables <b>sans même avoir besoin d'un mot de passe</b>, avec des exemples d'attaque <u>déjà publics</u>. Les éditeurs ont publié des <b>correctifs</b> : chaque entreprise qui utilise Java ou NGINX doit <u>les installer en priorité absolue</u> et vérifier la liste de ses logiciels exposés sur Internet. Pour le grand public, la règle reste la même : <u>accepter les mises à jour dès qu'elles sont proposées</u>, sur l'ordinateur comme sur le téléphone. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-23.jpg" /> ]]>
-</description>
-<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-23.jpg" length="0" type="image/jpg"/>
 </item>
 </channel>
 </rss>
