@@ -4,18 +4,30 @@
 <title>Veille cybersécurité — France &amp; monde</title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <description>Veille quotidienne de l'actualité de la cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes cyberattaques internationales.</description>
-<lastBuildDate>Mon, 07 Dec 2026 07:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 07:00:00 GMT</lastBuildDate>
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>cyber-briefing-rss</generator>
 <language>fr</language>
 <image>
 <title>Veille cybersécurité — France &amp; monde</title>
-<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-07.jpg</url>
+<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-08.jpg</url>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 </image>
 <copyright>Veille cybersécurité</copyright>
 <category>Cybersécurité</category>
 <atom:link href="https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>
+<![CDATA[ Cyberattaque à Paris : une clinique privée annule près de 150 opérations ]]>
+</title>
+<link>https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/une-clinique-privee-parisienne-visee-par-une-cyberattaque-7856942</link>
+<guid>https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/une-clinique-privee-parisienne-visee-par-une-cyberattaque-7856942</guid>
+<pubDate>Tue, 08 Dec 2026 07:00:00 GMT</pubDate>
+<description>
+<![CDATA[ La <b>clinique Bizet</b>, un établissement privé du <b>16e arrondissement de Paris</b>, a été victime d'une <b>cyberattaque</b> dans la <u>nuit du 6 au 7 décembre 2026</u>, a révélé <b>France Inter</b>. Les pirates ont formulé une <b>demande de rançon</b> et l'attaque a touché <i>l'ensemble des logiciels</i> utilisés par les soignants. La clinique a dû <b>annuler toutes les interventions chirurgicales programmées</b> ce lundi, soit <b>près de 150 opérations</b> reportées. Les <b>lignes téléphoniques</b> et la <b>connexion Internet</b> de l'établissement sont également indisponibles, tandis que les équipes travaillent au rétablissement des services. À ce stade, <u>le montant de la rançon, l'identité des attaquants et l'existence d'un éventuel vol de données restent inconnus</u>. Ces annulations relèvent de la prudence : avant une opération, les soignants doivent consulter les <i>antécédents médicaux</i>, vérifier les allergies et préparer l'anesthésie, une organisation qui repose aujourd'hui sur des outils numériques. Les établissements de santé sont des cibles prisées des cybercriminels, car <i>leur urgence opérationnelle est un puissant moyen de chantage</i> et les dossiers médicaux contiennent des informations particulièrement sensibles. Selon le panorama de la cybermenace de l'<b>ANSSI</b>, l'Agence nationale de la sécurité des systèmes d'information, <b>le secteur de la santé représentait 10 % des incidents</b> traités par l'agence en 2025. L'actualité française ne manque pas d'exemples : le <u>4 décembre</u>, le <b>CHU de Bordeaux</b> a confirmé la publication sur le <i>dark web</i> de données concernant <b>près de quatre millions de personnes</b>. Dès <u>octobre 2026</u>, le <b>CERT Santé</b> et le <b>CERT-FR</b> alertaient déjà sur des <i>vulnérabilités critiques</i> présentes dans plusieurs solutions numériques destinées aux établissements médicaux. Pour les patients concernés, la clinique publie des coordonnées alternatives sur son site officiel : <u>en cas d'urgence médicale, composer le 15 ou le 112</u>. Au-delà de cet incident, le message est clair : <u>la cybersécurité fait désormais partie intégrante de la protection des patients</u>. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-08.jpg" /> ]]>
+</description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-08.jpg" length="0" type="image/jpg"/>
+</item>
 <item>
 <title>
 <![CDATA[ Cyberattaque : le géant des batteries LG Energy Solution arrête toutes ses usines dans le monde ]]>
@@ -72,7 +84,7 @@
 <guid>https://www.bfmtv.com/tech/cybersecurite/la-bred-banque-populaire-confirme-avoir-ete-victime-d-une-cyberattaque-des-donnees-compromises_AV-202612020612.html</guid>
 <pubDate>Wed, 02 Dec 2026 15:19:00 GMT</pubDate>
 <description>
-<![CDATA[ La <b>BRED Banque Populaire</b>, une des principales banques françaises, a annoncé <u>mercredi 2 décembre 2026</u> avoir été la cible d'une cyberattaque le <u>1er décembre</u>, qui a entraîné un <b>vol de données</b> concernant selon la banque <b>moins de 3 % de ses clients</b>. Dès la détection, l'établissement du groupe <b>BPCE</b> a activé ses procédures de sécurité et a décidé de <b>suspendre temporairement</b> l'accès à sa banque en ligne et à son application mobile, ainsi que <i>« certaines opérations et transactions »</i>, pour <u>prévenir tout mouvement frauduleux et protéger les avoirs des clients</u>. Cette interruption est donc une décision de la banque, et non l'œuvre des attaquants. À ce stade, ses premières vérifications n'ont révélé <i>« aucun impact financier »</i> ni aucune opération frauduleuse en lien avec l'incident, précise l'établissement, qui a signalé l'affaire à la <b>CNIL</b>, l'autorité française de protection des données personnelles. La banque assure enfin qu'il n'y a <i>« aucune comparaison »</i> à faire avec la cyberattaque ayant visé le <b>Crédit Mutuel Arkéa</b> début novembre, dont le préjudice pourrait dépasser <b>100 millions d'euros</b>. Pour les clients, les bons réflexes sont simples : <u>surveiller ses comptes, se méfier des messages réclamant des codes ou mots de passe, et ne jamais communiquer ses identifiants</u>. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-03.jpg" /> ]]>
+<![CDATA[ La <b>BRED Banque Populaire</b>, une des principales banques françaises, a annoncé <u>mercredi 2 décembre 2026</u> avoir été la cible d'une cyberattaque le <u>1er décembre</u>, qui a entraîné un <b>vol de données</b> concernant selon la banque <b>moins de 3 % de ses clients</b>. Dès la détection, l'établissement du groupe <b>BPCE</b> a activé ses procédures de sécurité et a décidé de <b>suspendre temporairement</b> l'accès à sa banque en ligne et à son application mobile, ainsi que <i>« certaines opérations et transactions »</i>, pour <u>prévenir tout mouvement frauduleux et protéger les avoirs des clients</u>. Cette interruption est donc une décision de la banque, et non l'œuvre des attaquants. À ce stade, ses premières vérifications n'ont révélé <i>« aucun impact financier »</i> ni aucune opération frauduleuse en lien avec l'incident, précise l'établissement, qui a signalé l'affaire à la <b>CNIL</b>, l'autorité française de protection des données personnelles. La banque assure enfin qu'il y a <i>« aucune comparaison »</i> à faire avec la cyberattaque ayant visé le <b>Crédit Mutuel Arkéa</b> début novembre, dont le préjudice pourrait dépasser <b>100 millions d'euros</b>. Pour les clients, les bons réflexes sont simples : <u>surveiller ses comptes, se méfier des messages réclamant des codes ou mots de passe, et ne jamais communiquer ses identifiants</u>. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-03.jpg" /> ]]>
 </description>
 <enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-03.jpg" length="0" type="image/jpg"/>
 </item>
@@ -124,18 +136,6 @@
 <![CDATA[ Le patron de l'<b>ANSSI</b>, l'Agence nationale de la sécurité des systèmes d'information, a prévenu le <u>26 novembre</u> que la menace d'attaques informatiques est <i>« sans précédent »</i> et qu'elle <b>va encore augmenter</b> : <i>« on se prépare potentiellement à des chocs »</i>. Il invite chaque organisation, et même chacun, à repérer les outils numériques dont il dépend et à <u>prévoir un « plan B »</u> pour continuer à travailler le jour où l'informatique tombe en panne. Il juge <b>impossible</b> le truquage d'une élection par cyberattaque en France ; le risque réel observé par l'agence, c'est la <b>déstabilisation</b> : des attaques qui visent à faire douter, y compris du processus démocratique. Son message : <u>« il ne faut jamais se considérer comme prêts »</u>, car le numérique s'est construit avec une forme d'insouciance pendant trente ans. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-26.jpg" /> ]]>
 </description>
 <enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-26.jpg" length="0" type="image/jpg"/>
-</item>
-<item>
-<title>
-<![CDATA[ Hôpitaux et services publics : des piratages perturbent des services essentiels ]]>
-</title>
-<link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
-<guid>cyber-briefing-2026-11-30</guid>
-<pubDate>Wed, 25 Nov 2026 08:00:00 +0100</pubDate>
-<description>
-<![CDATA[ Un <b>hôpital de Guadeloupe</b> a été touché le <u>21 novembre</u> par une cyberattaque d'ampleur : le personnel continue de soigner <i>« au ralenti »</i>, sans les outils informatiques habituels, et le retour à la normale <b>peut prendre plusieurs semaines</b>. En métropole, l'<b>aviation civile</b> a révélé qu'un intrus s'était introduit dans son <b>portail de paiements en ligne</b> : identités, historiques de commandes et fragments de cartes bancaires ont été exposés, et les usagers ont été invités à la vigilance face aux messages frauduleux. La leçon pour tous les organismes essentiels : <u>prévoir un mode dégradé</u> pour continuer à fonctionner, <u>tester ses sauvegardes</u> et <u>ne jamais laisser un accès à distance sans surveillance</u>. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-25.jpg" /> ]]>
-</description>
-<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-11-25.jpg" length="0" type="image/jpg"/>
 </item>
 </channel>
 </rss>
