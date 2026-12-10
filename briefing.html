@@ -55,7 +55,7 @@
   }
   img.theme-image {
     width: 100%;
-    max-height: 380px;
+    height: auto;
     object-fit: cover;
     border-radius: 8px;
     margin-bottom: 28px;
@@ -75,8 +75,7 @@
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap:
- 8px;
+    gap: 8px;
   }
   footer .brand { font-size: 17px; }
   footer .src { font-size: 13px; color: #b8c2c7; }
@@ -88,15 +87,16 @@
     <div class="subtitle">Veille quotidienne · France &amp; monde</div>
   </header>
   <main>
-    <span class="date">Mercredi 9 décembre 2026 · Article du jour</span>
-    <h1>Messageries d'entreprise : alerte sur une faille active d'Exchange Server, encore sans correctif</h1>
-    <img class="theme-image" src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-09.jpg" alt="Illustration du jour : serveurs de messagerie stylisés en 3D isométrique, un bouclier et un cadenas bloquant un courriel piégé tandis qu'un flux de correctifs rejoint les serveurs, ambiance sobre et professionnelle" onerror="this.style.display='none'">
+    <span class="date">Jeudi 10 décembre 2026 · Article du jour</span>
+    <h1>Une faille critique chez Microsoft déjà attaquée : l'urgence est de mettre à jour les serveurs</h1>
+    <img class="theme-image" src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-10.jpg" alt="Illustration du jour : rangée de baies de serveurs stylisées en 3D isométrique, un grand cadenas protecteur au-dessus du serveur central, un flux de correctifs dorés et de boucliers verts scellant les machines, ambiance bleutée sobre et professionnelle" onerror="this.style.display='none'">
     <div class="article">
-      <p>Le <b>CERT-FR</b>, le centre gouvernemental de veille et d'alerte rattaché à l'<b>ANSSI</b>, l'Agence nationale de la sécurité des systèmes d'information, a publié <u>lundi 7 décembre 2026</u> une alerte sur une <b>faille de sécurité</b> touchant <i>Outlook Web Access</i>, la version navigateur de la messagerie <b>Exchange Server</b> de Microsoft, utilisée par de nombreuses entreprises et administrations. Référencée <b>CVE-2026-145693</b>, cette faiblesse est déjà <i>« activement exploitée »</i> par des cybercriminels, selon le bulletin du CERT-FR et l'avis publié par Microsoft le <u>6 décembre</u>. Le scénario est simple : l'attaquant n'a besoin d'aucun mot de passe, il envoie un <b>courriel piégé</b> et, dès que le destinataire l'ouvre dans le webmail, du code s'exécute dans son navigateur, ce que les spécialistes appellent une faille <i>XSS</i>. Microsoft n'a <u>pas encore publié de correctif définitif</u> : en attendant, l'éditeur réactive une parade provisoire mise en place au printemps, une consigne qui dicte au navigateur quels scripts il a le droit d'exécuter. Bonne nouvelle pour le grand public : la faille ne touche que les serveurs installés et gérés en interne par les organisations, et <b>Exchange Online</b>, la version hébergée par Microsoft dans le cloud, n'est pas concernée. Les serveurs encore sous <b>Exchange 2016 ou 2019</b>, privés de support depuis le <u>14 octobre 2025</u>, sont en revanche déclarés <i>« définitivement vulnérables »</i>. Au printemps, une faille similaire avait été exploitée par un groupe d'espionnage pour cibler des administrations américaines et européennes, des télécoms et la finance. Les organisations concernées doivent vérifier que la protection automatique de Microsoft est bien active et surveiller les signes de comptes compromis : connexions suspectes au webmail, règles de boîte de réception inexpliquées, transferts automatiques inattendus. Pour tous, le réflexe reste le même : <u>ouvrir avec prudence les courriels inattendus et installer les mises à jour dès leur publication</u>.</p>
+      <p>Le <b>CERT-FR</b>, le centre gouvernemental de veille et d'alerte rattaché à l'<b>ANSSI</b>, l'Agence nationale de la sécurité des systèmes d'information, a publié <u>mercredi 9 décembre 2026</u> une alerte urgente sur une <b>faille critique</b> baptisée <i>NemesIIS</i>, qui touche le <b>.NET Framework</b> de Microsoft, une technologie installée depuis des décennies sur de nombreux serveurs d'entreprises, d'administrations et d'hôpitaux. Référencée <b>CVE-2026-142748</b> et notée <b>9,8 sur 10</b> en gravité, cette faiblesse permet à un attaquant de prendre la main à distance sur un serveur avec <i>une simple requête envoyée depuis Internet, sans identifiant ni mot de passe</i>. La faille a été découverte par le chercheur <b>Adam Kues</b>, de la société <b>Searchlight Cyber</b>, et signalée à Microsoft le <u>2 décembre</u>. Microsoft a publié ses <b>correctifs le 8 décembre</b>, mais l'ANSSI a d'ores et déjà constaté des <b>tentatives d'exploitation</b>. Moins de 24 heures après la publication des correctifs, la société américaine de cybersécurité <b>Huntress</b> recensait déjà <b>plus de 532 serveurs impactés</b> au sein d'environ <b>465 organisations</b> dans le monde. Les pirates cherchent désormais à installer des logiciels malveillants, à dérober des identifiants et à prendre durablement le contrôle des machines compromises. Les versions <b>3.5, 4.6.2 à 4.8.1</b> du .NET Framework sont concernées, et les applications comme <b>Exchange Server</b> ou <b>SharePoint Server</b> s'appuient sur cette plateforme ; en revanche, la version moderne <i>ASP.NET Core</i> n'est pas touchée. Aucun correctif n'est prévu pour les vieux serveurs <b>Windows Server 2012</b>, privés de support, qui restent vulnérables. Le CERT-FR demande aux organisations de <u>installer les mises à jour dès maintenant puis de redémarrer leurs serveurs</u>, et met à disposition des règles de détection pour repérer les traces d'attaque dans les journaux des serveurs. Pour le grand public, cette faille est avant tout l'affaire des équipes informatiques : <u>le bon réflexe reste de vérifier que les mises à jour sont bien installées sur les appareils et les logiciels qu'on utilise tous les jours</u>.</p>
     </div>
     <div class="sources">
-      Sources : <a href="https://www.clubic.com/actualite-643309-un-e-mail-piege-peut-suffire-a-compromettre-exchange-server-et-microsoft-n-a-toujours-pas-de-correctif.html">Clubic</a> ·
-      <a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">The Hacker News</a>
+      Sources : <a href="https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020">CERT-FR</a> ·
+      <a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee">Le Monde Informatique</a> ·
+      <a href="https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/">SecurityWeek</a>
     </div>
   </main>
   <footer>
