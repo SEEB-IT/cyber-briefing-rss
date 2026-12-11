@@ -4,18 +4,32 @@
 <title>Veille cybersécurité — France &amp; monde</title>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 <description>Veille quotidienne de l'actualité de la cybersécurité en France et dans le monde : recommandations ANSSI, alertes CERT-FR, cybermalveillance.gouv.fr, grandes cyberattaques internationales.</description>
-<lastBuildDate>Thu, 10 Dec 2026 07:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 07:00:00 GMT</lastBuildDate>
 <docs>http://blogs.law.harvard.edu/tech/rss</docs>
 <generator>cyber-briefing-rss</generator>
 <language>fr</language>
 <image>
 <title>Veille cybersécurité — France &amp; monde</title>
-<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-10.jpg</url>
+<url>https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-11.jpg</url>
 <link>https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml</link>
 </image>
 <copyright>Veille cybersécurité</copyright>
 <category>Cybersécurité</category>
 <atom:link href="https://groupeseeb.sharepoint.com/it/Documents%20partages/Flux%20RSS%20Cybers%C3%A9curit%C3%A9/feed.xml" rel="self" type="application/rss+xml"/>
+
+<item>
+<title>
+<![CDATA[ Piratage du fisc : la Cnil donne six mois à Bercy pour sécuriser les données des Français ]]>
+</title>
+<link>https://www.huffingtonpost.fr/france/article/la-cnil-lance-un-ultimatum-a-bercy-apres-les-piratages-subis-par-le-fisc-cet-ete_372192.html</link>
+<guid>https://www.huffingtonpost.fr/france/article/la-cnil-lance-un-ultimatum-a-bercy-apres-les-piratages-subis-par-le-fisc-cet-ete_372192.html</guid>
+<pubDate>Thu, 11 Dec 2026 07:00:00 GMT</pubDate>
+<description>
+<![CDATA[ La <b>Cnil</b>, la Commission nationale de l'informatique et des libertés, le gendarme français des données personnelles, a mis en demeure <u>jeudi 10 décembre 2026</u> le ministère de l'Action et des Comptes publics, dont relève le fisc, pour de <i>« nombreux manquements »</i> à son obligation de sécurité. Cette décision fait suite aux deux intrusions révélées <u>en août dernier</u>, revendiquées par un groupe de pirates baptisé <b>ZeroBytes</b>, qui ont conduit au vol de données concernant <b>près d'un million de personnes</b> : environ <b>700 000 particuliers et professionnels</b> et quelque <b>200 000 comptes</b> du cadastre. L'autorité donne <u>six mois</u> à l'administration pour sécuriser l'accès à ses fichiers, conformément au règlement européen sur la protection des données, le <i>RGPD</i>. Les investigations de la Cnil ont révélé des défaillances importantes dans la protection des systèmes du fisc. L'<b>ANSSI</b>, l'Agence nationale de la sécurité des systèmes d'information, avait indiqué que ces vols n'étaient <i>« pas la conséquence d'une attaque sophistiquée »</i> mais de l'exploitation de faiblesses au sein des systèmes de l'administration. Une note sénatoriale avait elle aussi pointé des <i>« fragilités structurelles »</i> et des lacunes dans les contrôles menés après ces incidents. Les pirates avaient affirmé avoir revendu les données volées pour une somme se chiffrant <i>« en milliers d'euros »</i>, une affirmation impossible à vérifier. <b>Deux suspects</b> ont été mis en examen dans le cadre de l'enquête pénale. La Direction générale des finances publiques assure avoir <u>renforcé sa cybersécurité dès le printemps</u>, précisant que plusieurs mesures demandées sont <i>« d'ores et déjà effectives »</i> et que la plupart sont en cours de mise en œuvre. Elle indique qu'à ce jour, <i>« aucun dommage imputable aux vols de données n'a pu être documenté »</i>, selon les informations échangées avec les autres administrations. La mise en demeure est une étape formelle : si l'administration ne se met pas en conformité dans les délais, elle s'expose à des sanctions financières. Pour les personnes concernées, les bons réflexes restent les mêmes : <u>se méfier des messages ou appels évoquant leur situation fiscale et ne jamais communiquer ses identifiants</u>. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-11.jpg" /> ]]>
+</description>
+<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-11.jpg" length="0" type="image/jpg"/>
+</item>
+
 <item>
 <title>
 <![CDATA[ Une faille critique chez Microsoft déjà attaquée : l'urgence est de mettre à jour les serveurs ]]>
@@ -132,19 +146,6 @@ atements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-
 <![CDATA[ Des fichiers des ministères grecs des <b>Affaires étrangères</b> et de la <b>Justice</b> ont été consultés par des pirates informatiques, a révélé <u>mardi 1er décembre 2026</u> Michalis Bletsas, le directeur de l'Autorité nationale de cybersécurité grecque, qui évoque une intrusion de <i>« faible intensité »</i> probablement menée par un <b>groupe chinois connu</b>. L'intrusion, qui a visé notamment la messagerie du ministère des Affaires étrangères, n'a été repérée ni par les employés ni par les responsables de la sécurité des deux ministères : elle a été découverte par une <b>société privée de cybersécurité</b>, qui a  trouvé ces fichiers grecs en circulation sur Internet et a alerté les autorités. Le réseau classifié qui porte les documents diplomatiques <b>n'a pas été touché</b>. Le premier ministre <b>Kyriakos Mitsotakis</b> a réuni <u>lundi 30 novembre</u> les responsables du renseignement et de la sécurité pour faire le point sur la cybersécurité de l'État, avant la prise par la Grèce de la présidence tournante de l'<b>Union européenne</b> en <u>juillet 2027</u>. Michalis Bletsas a par ailleurs signalé une hausse d'environ <b>85 %</b> des tentatives d'intrusion contre les systèmes de l'État grec en 2026 par rapport à 2025. Le porte-parole du gouvernement, <b>Pavlos Marinakis</b>, a relativisé l'incident, assurant que la réunion était programmée à l'avance et qu'il y avait <i>« rien de préoccupant »</i>. L'affaire rappelle qu'une intrusion peut rester invisible des semaines : <u>vérifier ses comptes, installer les mises à jour et changer ses mots de passe</u> reste le meilleur réflexe. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-02.jpg" /> ]]>
 </description>
 <enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-02.jpg" length="0" type="image/jpg"/>
-</item>
-
-<item>
-<title>
-<![CDATA[ Cyberattaque assistée par l'IA : le Canada sécurise ses réseaux gouvernementaux ]]>
-</title>
-<link>https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37</link>
-<guid>https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37</guid>
-<pubDate>Tue, 01 Dec 2026 02:19:00 GMT</pubDate>
-<description>
-<![CDATA[ Le gouvernement canadien a annoncé le <u>1er décembre 2026</u> avoir détecté des <b>activités non autorisées</b> dans ses réseaux informatiques, apparemment menées à l'aide d'outils d'<b>intelligence artificielle</b>. Des sites et services publics <u>pourraient être temporairement mis hors ligne</u>, par précaution, pendant l'installation de <b>correctifs  de sécurité</b>. L'activité a été repérée <u>au cours des dernières semaines</u> : le gouvernement n'a pas identifié les attaquants et n'a pas confirmé de vol de données, mais promet d'avertir rapidement les personnes concernées si leurs informations s'avèrent touchées. Le Centre canadien de la cybersécurité explique que les attaquants utilisent de plus en plus des <i>outils automatisés assistés par l'IA</i> pour enchaîner plus vite les étapes d'une attaque contre de nombreuses cibles à la fois : <i>« l'IA aide les attaquants à trouver et utiliser les failles plus rapidement, laissant moins de temps pour réagir »</i>. D'autres organisations au Canada et ailleurs dans le monde ont détecté des incidents similaires : la <b>Commission européenne</b> a subi une attaque assistée par l'IA détectée le <u>22 octobre</u>, dont la plupart des applications avaient été restaurées au <u>19 novembre</u>, et le <b>Royaume-Uni</b> a vu des services de retraites et de pensions perturbés la semaine dernière. Pour les organisations comme pour le grand public, la leçon est la même : <u>installer rapidement les mises à jour de sécurité</u> dès qu'elles sont proposées. <br /><br /><img src="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-01.jpg" /> ]]>
-</description>
-<enclosure url="https://raw.githubusercontent.com/SEEB-IT/cyber-briefing-rss/main/img/2026-12-01.jpg" length="0" type="image/jpg"/>
 </item>
 
 </channel>
